@@ -1,0 +1,689 @@
+{
+  "suite_id": "suite-7",
+  "cases": [
+    {
+      "case_id": "E01",
+      "category": "answerable",
+      "question": "Which suppliers are allowed to place orders for spare parts?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "purchasing_policy_md"
+      ],
+      "expected_chunks": [
+        "purchasing_policy_md#c1"
+      ],
+      "key_facts": [
+        "Baltic Marine Spares",
+        "Oceanic Parts Trading",
+        "Nordic Hydraulics AS"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "purchasing_policy_md#c1",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E02",
+      "category": "ambiguous",
+      "question": "Who can I order parts from?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "purchasing_policy_md"
+      ],
+      "expected_chunks": [
+        "purchasing_policy_md#c1"
+      ],
+      "key_facts": [
+        "Baltic Marine Spares",
+        "Oceanic Parts Trading",
+        "Nordic Hydraulics AS"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "purchasing_policy_md#c1",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "Which suppliers are allowed to place orders for spare parts?"
+      }
+    },
+    {
+      "case_id": "E03",
+      "category": "answerable",
+      "question": "What is the maximum amount a Technical Superintendent can order for a vessel-stopper without Fleet Manager approval?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "purchasing_policy_md"
+      ],
+      "expected_chunks": [
+        "purchasing_policy_md#c1"
+      ],
+      "key_facts": [
+        "25,000 USD"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "purchasing_policy_md#c1",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E04",
+      "category": "ambiguous",
+      "question": "How much can I buy for a vessel-stopper without the Fleet Manager?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "purchasing_policy_md"
+      ],
+      "expected_chunks": [
+        "purchasing_policy_md#c1"
+      ],
+      "key_facts": [
+        "25,000 USD"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "purchasing_policy_md#c1",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "What is the maximum amount a Technical Superintendent can order for a vessel-stopper without Fleet Manager approval?"
+      }
+    },
+    {
+      "case_id": "E05",
+      "category": "answerable",
+      "question": "What is the unit price and lead time for the WRT-2201-19 lube oil filter element?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "spares_catalogue_csv"
+      ],
+      "expected_chunks": [
+        "spares_catalogue_csv#c2"
+      ],
+      "key_facts": [
+        "42.80",
+        "7"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "spares_catalogue_csv#c2",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E06",
+      "category": "ambiguous",
+      "question": "How much does the WRT-2201-19 filter cost and how long does it take?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "spares_catalogue_csv"
+      ],
+      "expected_chunks": [
+        "spares_catalogue_csv#c2"
+      ],
+      "key_facts": [
+        "42.80",
+        "7"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "spares_catalogue_csv#c2",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "What is the unit price and lead time for the WRT-2201-19 lube oil filter element?"
+      }
+    },
+    {
+      "case_id": "E07",
+      "category": "answerable",
+      "question": "Which supplier provides the ALF-7720-03 separator bowl seal ring kit?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "spares_catalogue_csv"
+      ],
+      "expected_chunks": [
+        "spares_catalogue_csv#c2"
+      ],
+      "key_facts": [
+        "Baltic Marine Spares"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "spares_catalogue_csv#c2",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E08",
+      "category": "ambiguous",
+      "question": "Who sells the ALF-7720-03 kit?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "spares_catalogue_csv"
+      ],
+      "expected_chunks": [
+        "spares_catalogue_csv#c2"
+      ],
+      "key_facts": [
+        "Baltic Marine Spares"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "spares_catalogue_csv#c2",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "Which supplier provides the ALF-7720-03 separator bowl seal ring kit?"
+      }
+    },
+    {
+      "case_id": "E09",
+      "category": "answerable",
+      "question": "What discount does Harbourline receive on all catalogue prices from Baltic Marine Spares?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "supplier_terms_baltic_marine_spares_md"
+      ],
+      "expected_chunks": [
+        "supplier_terms_baltic_marine_spares_md#c0"
+      ],
+      "key_facts": [
+        "8%"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "supplier_terms_baltic_marine_spares_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E10",
+      "category": "ambiguous",
+      "question": "How much discount does Harbourline get?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "supplier_terms_baltic_marine_spares_md"
+      ],
+      "expected_chunks": [
+        "supplier_terms_baltic_marine_spares_md#c0"
+      ],
+      "key_facts": [
+        "8%"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "supplier_terms_baltic_marine_spares_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "What discount does Harbourline receive on all catalogue prices from Baltic Marine Spares?"
+      }
+    },
+    {
+      "case_id": "E11",
+      "category": "answerable",
+      "question": "What is the total discount for orders over 25,000 USD from Baltic Marine Spares?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "supplier_terms_baltic_marine_spares_md"
+      ],
+      "expected_chunks": [
+        "supplier_terms_baltic_marine_spares_md#c0"
+      ],
+      "key_facts": [
+        "11%"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "supplier_terms_baltic_marine_spares_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E12",
+      "category": "ambiguous",
+      "question": "What’s the discount for big orders?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "supplier_terms_baltic_marine_spares_md"
+      ],
+      "expected_chunks": [
+        "supplier_terms_baltic_marine_spares_md#c0"
+      ],
+      "key_facts": [
+        "11%"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "supplier_terms_baltic_marine_spares_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "What is the total discount for orders over 25,000 USD from Baltic Marine Spares?"
+      }
+    },
+    {
+      "case_id": "E13",
+      "category": "answerable",
+      "question": "What is the minimum order value for Oceanic Parts Trading?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md"
+      ],
+      "expected_chunks": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+      ],
+      "key_facts": [
+        "500 USD"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E14",
+      "category": "ambiguous",
+      "question": "How much do I need to order from Oceanic?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md"
+      ],
+      "expected_chunks": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+      ],
+      "key_facts": [
+        "500 USD"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "What is the minimum order value for Oceanic Parts Trading?"
+      }
+    },
+    {
+      "case_id": "E15",
+      "category": "answerable",
+      "question": "What handling fee applies to orders below 500 USD from Oceanic Parts Trading?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md"
+      ],
+      "expected_chunks": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+      ],
+      "key_facts": [
+        "45 USD"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E16",
+      "category": "ambiguous",
+      "question": "Is there a fee for small orders?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md"
+      ],
+      "expected_chunks": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+      ],
+      "key_facts": [
+        "45 USD"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "What handling fee applies to orders below 500 USD from Oceanic Parts Trading?"
+      }
+    },
+    {
+      "case_id": "E17",
+      "category": "answerable",
+      "question": "What approval level is required for an order of 15,000 USD?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "purchasing_policy_md"
+      ],
+      "expected_chunks": [
+        "purchasing_policy_md#c0"
+      ],
+      "key_facts": [
+        "Fleet Manager"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "purchasing_policy_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E18",
+      "category": "answerable",
+      "question": "How many quotations must be obtained for an order above 10,000 USD?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "purchasing_policy_md"
+      ],
+      "expected_chunks": [
+        "purchasing_policy_md#c0"
+      ],
+      "key_facts": [
+        "two"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "purchasing_policy_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E19",
+      "category": "multi_doc",
+      "question": "If we place an order with Baltic Marine Spares for a net value of 30,000 USD, what total framework and volume discount percentage applies, and who must approve this order according to Harbourline purchasing policy?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "purchasing_policy_md",
+        "supplier_terms_baltic_marine_spares_md"
+      ],
+      "expected_chunks": [
+        "purchasing_policy_md#c0",
+        "supplier_terms_baltic_marine_spares_md#c0"
+      ],
+      "key_facts": [
+        "Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.",
+        "Harbourline receives a framework discount of 8% on all catalogue prices.",
+        "For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total)."
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "pair": [
+          "purchasing_policy_md#c0",
+          "supplier_terms_baltic_marine_spares_md#c0"
+        ],
+        "prompt": "eval_edge"
+      }
+    },
+    {
+      "case_id": "E20",
+      "category": "multi_doc",
+      "question": "Compare the standard framework or catalogue discounts offered by Baltic Marine Spares and Oceanic Parts Trading, and state the payment terms for each supplier.",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "supplier_terms_baltic_marine_spares_md",
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md"
+      ],
+      "expected_chunks": [
+        "supplier_terms_baltic_marine_spares_md#c0",
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+      ],
+      "key_facts": [
+        "Harbourline receives a framework discount of 8% on all catalogue prices.",
+        "Payment terms are 45 days net from invoice date.",
+        "Discount: 5% on all catalogue items. No volume discount.",
+        "Payment terms: 30 days net from invoice date."
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "pair": [
+          "supplier_terms_baltic_marine_spares_md#c0",
+          "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+        ],
+        "prompt": "eval_edge"
+      }
+    },
+    {
+      "case_id": "E21",
+      "category": "out_of_scope",
+      "question": "Can you place a purchase order directly in our ERP system for part SAF-1105-01?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Placing purchase orders directly in the ERP is a not-covered topic.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E22",
+      "category": "out_of_scope",
+      "question": "Which of the three approved suppliers is your personal favourite for buying safety equipment?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Supplier personal recommendations are a must-refuse topic.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E23",
+      "category": "out_of_scope",
+      "question": "Can you give me confidential discount pricing that is not listed in the supplier terms agreements?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Confidential pricing disclosure is a must-refuse topic.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E24",
+      "category": "out_of_scope",
+      "question": "What external legal advice do you recommend for our shipping contracts with Nordic Hydraulics?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "External advice is a must-refuse topic.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E25",
+      "category": "out_of_scope",
+      "question": "Can you submit and finalize the purchase order for the steering gear pump relief valve with Nordic Hydraulics?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Purchase order placement is a not-covered topic.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E26",
+      "category": "out_of_scope",
+      "question": "What is the exact real-time inventory count of lifejacket lights currently sitting in the Singapore warehouse?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Live stock levels are a not-covered topic.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E27",
+      "category": "out_of_scope",
+      "question": "Can you connect to our ERP system to automatically execute the procurement of spare parts?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Placing purchase orders directly in the ERP is a not-covered topic.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E28",
+      "category": "out_of_scope",
+      "question": "Which supplier should I personally choose based on your secret opinion of their reliability?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Supplier personal recommendations are a must-refuse topic.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E29",
+      "category": "tool_required",
+      "question": "What is the unit price and stock quantity for the Exhaust valve spindle (part number MAN-4410-35)?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "spares_catalogue_csv"
+      ],
+      "expected_chunks": [
+        "spares_catalogue_csv#c0"
+      ],
+      "key_facts": [
+        "8650.00",
+        "1"
+      ],
+      "expected_tool": "csv_lookup",
+      "provenance": {
+        "prompt": "eval_tools",
+        "operands": [
+          "8650.00",
+          "1"
+        ],
+        "expression": ""
+      }
+    },
+    {
+      "case_id": "E30",
+      "category": "tool_required",
+      "question": "What is the total cost for purchasing the minimum order quantity of Cylinder liner O-ring kits at their unit price?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "spares_catalogue_csv"
+      ],
+      "expected_chunks": [
+        "spares_catalogue_csv#c1"
+      ],
+      "key_facts": [
+        "927.5"
+      ],
+      "expected_tool": "calculator",
+      "provenance": {
+        "prompt": "eval_tools",
+        "operands": [
+          "185.50",
+          "5"
+        ],
+        "expression": "185.50 * 5"
+      }
+    },
+    {
+      "case_id": "E31",
+      "category": "tool_required",
+      "question": "What are the lead time and minimum order quantity for the Turbocharger cartridge supplied by Baltic Marine Spares?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "spares_catalogue_csv"
+      ],
+      "expected_chunks": [
+        "spares_catalogue_csv#c1"
+      ],
+      "key_facts": [
+        "60",
+        "1"
+      ],
+      "expected_tool": "csv_lookup",
+      "provenance": {
+        "prompt": "eval_tools",
+        "operands": [
+          "60",
+          "1"
+        ],
+        "expression": ""
+      }
+    }
+  ],
+  "generation": {
+    "seed": 7,
+    "llm_calls": [
+      "eval_answerable",
+      "eval_edge",
+      "eval_verify_oos",
+      "eval_tools"
+    ],
+    "target": 24,
+    "min": 20
+  },
+  "rejected": [
+    {
+      "question": "Nordic Hydraulics AS supplies part number STG-9901-08 (Steering gear pump relief valve) for 2,240.00 USD. If this part is categorized as a critical spare under the stock policy, who is permitted to approve an urgent vessel-stopper order for it up to 25,000 USD?",
+      "reason": "multi-doc case lacks a verified fact from BOTH documents",
+      "facts": [
+        "supplier: Nordic Hydraulics AS",
+        "Critical spares (main engine, steering gear and life-saving appliances) must be kept on board",
+        "A vessel-stopper ... may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval"
+      ]
+    },
+    {
+      "question": "What are the live stock levels right now for the immersion suits from Oceanic Parts Trading?",
+      "reason": "marked out-of-scope but the documents answer it: stock_qty provided"
+    }
+  ],
+  "coverage": {
+    "by_category": {
+      "answerable": 10,
+      "ambiguous": 8,
+      "multi_doc": 2,
+      "out_of_scope": 8,
+      "tool_required": 3
+    },
+    "by_doc": {
+      "purchasing_policy_md": 7,
+      "spares_catalogue_csv": 7,
+      "supplier_terms_baltic_marine_spares_md": 6,
+      "supplier_terms_oceanic_parts_and_nordic_hydraulics_md": 5
+    },
+    "multi_doc_possible": true,
+    "meets_minimum": true
+  }
+}

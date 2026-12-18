@@ -1,0 +1,72 @@
+{
+  "root": "knowledge",
+  "documents": [
+    {
+      "doc_id": "purchasing_policy_md",
+      "rel_path": "purchasing_policy.md",
+      "type": "md",
+      "bytes": 1463,
+      "sha256": "0b3da4f58420d04c16c243ec1bc22252baff4873e29511a0fd8120ab916b75ba",
+      "char_count": 1460,
+      "pages": null,
+      "status": "ok",
+      "note": "",
+      "columns": null,
+      "row_count": null,
+      "preview": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 "
+    },
+    {
+      "doc_id": "spares_catalogue_csv",
+      "rel_path": "spares_catalogue.csv",
+      "type": "csv",
+      "bytes": 3367,
+      "sha256": "e177fcbfc0eeb120f709283e8582817ed278c512b35695413d2d1fceaef15a8f",
+      "char_count": 6738,
+      "pages": null,
+      "status": "ok",
+      "note": "",
+      "columns": [
+        "part_no",
+        "description",
+        "equipment",
+        "maker",
+        "supplier",
+        "unit_price_usd",
+        "lead_time_days",
+        "stock_qty",
+        "min_order_qty"
+      ],
+      "row_count": 28,
+      "preview": "part_no: MAN-4410-21 | description: Fuel injection valve nozzle | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Baltic Marine Spares | unit_price_usd: 1240.00 | lead_time_days: 21 | stock_qty: 6 | min_order_qty: 2\npart_no: MAN-4410-35 | description: Exhaust valve "
+    },
+    {
+      "doc_id": "supplier_terms_baltic_marine_spares_md",
+      "rel_path": "supplier_terms_baltic_marine_spares.md",
+      "type": "md",
+      "bytes": 1403,
+      "sha256": "948eb1d72ef8c0b1b618d4a7439b58dcb36e6e657f51bba73fa40d9beb79727f",
+      "char_count": 1400,
+      "pages": null,
+      "status": "ok",
+      "note": "",
+      "columns": null,
+      "row_count": null,
+      "preview": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. Fo"
+    },
+    {
+      "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+      "rel_path": "supplier_terms_oceanic_parts_and_nordic_hydraulics.md",
+      "type": "md",
+      "bytes": 1179,
+      "sha256": "ccf645a5346bffacb75566fabbfb99f80663ca4dd632852b645b9ba459735a99",
+      "char_count": 1176,
+      "pages": null,
+      "status": "ok",
+      "note": "",
+      "columns": null,
+      "row_count": null,
+      "preview": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a "
+    }
+  ],
+  "warnings": []
+}

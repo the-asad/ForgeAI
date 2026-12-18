@@ -1,0 +1,25 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+pycache/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Node / Next.js
+node_modules/
+.next/
+
+# OS
+.DS_Store
+*.egg-info/
+.cache/
+.uploads/
+*.tsbuildinfo
+
+# local dev launcher config (machine-specific absolute paths)
+.claude/

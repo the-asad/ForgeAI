@@ -1,0 +1,47 @@
+{
+  "selected": [
+    {
+      "name": "csv_lookup",
+      "config": {
+        "files": [
+          "spares_catalogue_csv"
+        ]
+      },
+      "justification": "Required to look up parts, suppliers, and prices in the spares catalogue.",
+      "topic_ids": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "name": "calculator",
+      "config": {},
+      "justification": "Required to calculate order totals with discounts and minimum order quantities.",
+      "topic_ids": [
+        "T3"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "tool": "csv_lookup",
+      "selected": true,
+      "reason": "needed by topics ['T1', 'T2']: Required to look up parts, suppliers, and prices in the spares catalogue."
+    },
+    {
+      "tool": "calculator",
+      "selected": true,
+      "reason": "needed by topics ['T3']: Required to calculate order totals with discounts and minimum order quantities."
+    },
+    {
+      "tool": "current_date",
+      "selected": false,
+      "reason": "no requirement needs capability 'current_date'"
+    },
+    {
+      "tool": "weather",
+      "selected": false,
+      "reason": "no requirement needs capability 'live_weather'"
+    }
+  ]
+}

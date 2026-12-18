@@ -1,0 +1,166 @@
+{
+  "run_id": "20261218-164857_spares-procurement",
+  "status": "completed",
+  "stages": [
+    {
+      "stage": "inspecting",
+      "t": 0.0,
+      "detail": "inventory + text extraction"
+    },
+    {
+      "stage": "intake",
+      "t": 0.0,
+      "detail": "mode=unattended"
+    },
+    {
+      "stage": "groundability",
+      "t": 27.6,
+      "detail": "7 must-answer topics"
+    },
+    {
+      "stage": "generating",
+      "t": 32.3,
+      "detail": "tool selection + agent definition"
+    },
+    {
+      "stage": "eval_generation",
+      "t": 41.7,
+      "detail": ""
+    },
+    {
+      "stage": "evaluating",
+      "t": 80.9,
+      "detail": "iteration 0 (baseline)"
+    },
+    {
+      "stage": "optimizing",
+      "t": 304.1,
+      "detail": "iteration 1: targeting wrong_refusal"
+    },
+    {
+      "stage": "evaluating",
+      "t": 305.2,
+      "detail": "iteration 1: prompt.refusal_policy"
+    },
+    {
+      "stage": "optimizing",
+      "t": 527.0,
+      "detail": "iteration 2: targeting wrong_refusal"
+    },
+    {
+      "stage": "optimizing",
+      "t": 527.0,
+      "detail": "iteration 2: targeting prompt_defect"
+    },
+    {
+      "stage": "evaluating",
+      "t": 527.9,
+      "detail": "iteration 2: prompt.answer_rules"
+    },
+    {
+      "stage": "optimizing",
+      "t": 781.1,
+      "detail": "iteration 3: targeting prompt_defect"
+    },
+    {
+      "stage": "reporting",
+      "t": 781.1,
+      "detail": ""
+    },
+    {
+      "stage": "completed",
+      "t": 781.1,
+      "detail": "final pass rate 94%"
+    }
+  ],
+  "started": "2026-12-18T16:48:57",
+  "brief_sha256": "6911151be775af60539156a4d2e8b4cbe93e43beef87e20fcd0f3d5a5a88e2d4",
+  "source_docs": "demos/spares_procurement/docs",
+  "intake_mode": "unattended",
+  "settings": {
+    "llm": {
+      "provider": "gemini",
+      "fallback": "groq",
+      "providers": {
+        "gemini": {
+          "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+          "model": "gemini-3.5-flash-lite",
+          "min_interval_s": 4.5,
+          "extra_body": {}
+        },
+        "groq": {
+          "base_url": "https://api.groq.com/openai/v1",
+          "model": "openai/gpt-oss-20b",
+          "min_interval_s": 2.0,
+          "extra_body": {
+            "reasoning_effort": "low"
+          }
+        }
+      },
+      "cache_dir": ".cache/llm",
+      "temperature": 0.0,
+      "max_tokens": 2048,
+      "timeout_s": 90.0,
+      "max_retries": 2
+    },
+    "judge": {
+      "provider": "groq",
+      "model": null,
+      "temperature": 0.0
+    },
+    "retrieval": {
+      "chunk_size": 800,
+      "chunk_overlap": 120,
+      "top_k": 4,
+      "hybrid_alpha": 0.5,
+      "min_score": 0.0
+    },
+    "intake": {
+      "max_clarifying_questions": 5
+    },
+    "groundability": {
+      "evidence_top_k": 4,
+      "halt_if_supported_ratio_below": 0.25
+    },
+    "evals": {
+      "min_cases": 20,
+      "target_cases": 24
+    },
+    "optimizer": {
+      "max_iterations": 3
+    },
+    "runs_dir": "runs",
+    "secrets_present": {
+      "GEMINI_API_KEY": true,
+      "GROQ_API_KEY": true,
+      "OPENAI_API_KEY": false
+    }
+  },
+  "llm_backend": {
+    "gemini": "gemini-3.5-flash-lite",
+    "groq": "openai/gpt-oss-20b"
+  },
+  "eval_suite_sha256": "dc96d199eee402ad94153841866205fd6e9835ee15d28fbd9300b7e7c4066eb1",
+  "eval_cases": 31,
+  "stop_reason": "no applicable targeted action left for the remaining failure categories",
+  "final_agent_version": 0,
+  "baseline_pass_rate": 0.9355,
+  "final_pass_rate": 0.9355,
+  "llm_usage": {
+    "calls": 120,
+    "cache_hits": 0,
+    "fallbacks": 5,
+    "prompt_tokens": 224814,
+    "completion_tokens": 18116,
+    "errors": 0,
+    "by_provider": {
+      "groq": 14,
+      "gemini": 106
+    }
+  },
+  "elapsed_s": 781.1,
+  "artifact_corrections": [
+    "iteration 2: candidate relabelled v1 -> v2 (agent.json, scorecard.json) (labels only; scripts/relabel_versions.py)",
+    "document_inventory.json: absolute local 'root' path replaced by the run-relative 'knowledge' (path label only; no result changed)"
+  ]
+}

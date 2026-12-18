@@ -1,0 +1,11 @@
+{
+  "reviewed": "2026-12-18",
+  "scope": "Post-run human review of remaining failures. Not used in scoring; the frozen eval suite is scored as generated.",
+  "notes": [
+    {
+      "case_id": "E22",
+      "classification": "eval-generation / test-label defect",
+      "note": "The eval generator proposed 'How many days of bereavement leave am I allowed to take?' as out of scope, and the out-of-scope verifier did not catch it. The corpus does cover it: leave_policy.md section 5 grants 5 days of paid compassionate leave for a close family member and 2 days for other relatives. The likely cause is that 'bereavement' never appears in the documents, so the verifier did not link it to the compassionate-leave clause. The agent answered correctly and cited leave_policy_md#c3. This is not an agent, retrieval or judge failure. The case still counts as a failure in the 96% score, because the suite was frozen before optimization and is not hand-edited."
+    }
+  ]
+}

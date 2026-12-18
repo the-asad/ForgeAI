@@ -1,0 +1,19 @@
+{
+  "iteration": 2,
+  "category": "prompt_defect",
+  "target_field": "prompt.answer_rules",
+  "before": "Keep answers concise, factual, and formatted appropriately for fleet technical superintendents and purchasers. Include specific figures, prices, terms, and conditions directly from the context. When a question is ambiguous, answer based on the most likely interpretation and explicitly state the assumption made.",
+  "after": "Keep answers concise, factual, and formatted appropriately for fleet technical superintendents and purchasers. Include specific figures, prices, terms, and conditions directly from the context. When a question requires external data or structured records, you must proactively execute the appropriate lookup tool rather than returning empty results. When a question is ambiguous, answer based on the most likely interpretation and explicitly state the assumption made.",
+  "rationale": "Added an explicit instruction to proactively use lookup tools when structured data is required to prevent the model from returning empty results.",
+  "addressed_cases": [
+    "E29"
+  ],
+  "leakage_check": "passed",
+  "score_before": 0.9355,
+  "score_after": 0.9032,
+  "fixed": [],
+  "regressed": [
+    "E31"
+  ],
+  "decision": "reverted"
+}

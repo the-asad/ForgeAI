@@ -1,0 +1,25 @@
+{
+  "selected": [],
+  "decisions": [
+    {
+      "tool": "csv_lookup",
+      "selected": false,
+      "reason": "no requirement needs capability 'structured_lookup'"
+    },
+    {
+      "tool": "calculator",
+      "selected": false,
+      "reason": "no requirement needs capability 'arithmetic'"
+    },
+    {
+      "tool": "current_date",
+      "selected": false,
+      "reason": "no requirement needs capability 'current_date'"
+    },
+    {
+      "tool": "weather",
+      "selected": false,
+      "reason": "no requirement needs capability 'live_weather'"
+    }
+  ]
+}

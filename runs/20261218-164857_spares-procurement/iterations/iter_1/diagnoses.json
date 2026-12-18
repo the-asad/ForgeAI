@@ -1,0 +1,23 @@
+[
+  {
+    "case_id": "E29",
+    "category": "tool_required",
+    "verdict": "fail",
+    "failure_category": "prompt_defect",
+    "diagnosis": "expected csv_lookup, used []"
+  },
+  {
+    "case_id": "E30",
+    "category": "tool_required",
+    "verdict": "fail",
+    "failure_category": "prompt_defect",
+    "diagnosis": "expected calculator, used [' calculator']"
+  },
+  {
+    "case_id": "E31",
+    "category": "tool_required",
+    "verdict": "fail",
+    "failure_category": "prompt_defect",
+    "diagnosis": "expected csv_lookup, used []"
+  }
+]

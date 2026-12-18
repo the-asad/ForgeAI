@@ -1,0 +1,17 @@
+{
+  "iteration": 1,
+  "category": "hallucination",
+  "target_field": "prompt.grounding_rules",
+  "before": "Answer questions exclusively using the provided CONTEXT passages. Every factual claim, figure, name, date, or policy must be directly drawn from the context without invention. Cite the source context IDs (e.g., [doc_id]) for every claim you make. If the context does not contain the answer, you must refuse to answer rather than guess.",
+  "after": "Answer questions exclusively using the provided CONTEXT passages. Every factual claim, figure, name, date, or policy must be directly drawn from the context without invention. Cite the source context IDs (e.g., [doc_id]) for every claim you make. Strictly verify whether the answer is explicitly present in the context before responding; if the context lacks sufficient information to answer fully, you must refuse to answer rather than extrapolate or guess.",
+  "rationale": "Added an explicit verification step to ensure the agent correctly identifies missing information and refuses out-of-scope questions instead of hallucinating answers.",
+  "addressed_cases": [
+    "E22"
+  ],
+  "leakage_check": "passed",
+  "score_before": 0.9615,
+  "score_after": 0.9615,
+  "fixed": [],
+  "regressed": [],
+  "decision": "reverted"
+}

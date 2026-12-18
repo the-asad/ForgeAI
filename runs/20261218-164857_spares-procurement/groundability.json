@@ -1,0 +1,196 @@
+{
+  "topics": [
+    {
+      "topic_id": "T1",
+      "topic": "spare parts lookup",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "spares_catalogue_csv#c1",
+          "doc_id": "spares_catalogue_csv",
+          "score": 4.049,
+          "snippet": "part_no: MAN-4410-60 | description: Cylinder liner O-ring kit | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Oceanic Parts Trading | unit_price_usd: 185.50 | lead_time_days: 10 | stock_qty: 40 | min_order_qty: 5\npart_no: WRT-2201-08 | description: Fuel pump plung"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c2",
+          "doc_id": "spares_catalogue_csv",
+          "score": 4.015,
+          "snippet": "part_no: WRT-2201-19 | description: Lube oil filter element | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 42.80 | lead_time_days: 7 | stock_qty: 120 | min_order_qty: 10\npart_no: WRT-2201-23 | description: Cylinder head gasket | equi"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c5",
+          "doc_id": "spares_catalogue_csv",
+          "score": 3.998,
+          "snippet": "part_no: CMP-3305-12 | description: Compressor piston ring set | equipment: Main air compressor Sperre HV2/200 | maker: Sperre | supplier: Oceanic Parts Trading | unit_price_usd: 240.00 | lead_time_days: 18 | stock_qty: 15 | min_order_qty: 2\npart_no: CMP-3305-18 | description: Unloader valve repair "
+        }
+      ],
+      "rationale": "The passages provide detailed spare parts catalogue entries including part numbers, descriptions, equipment, and makers.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T2",
+      "topic": "supplier details and stock",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 3.502,
+          "snippet": "# Baltic Marine Spares — Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. Fo"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c8",
+          "doc_id": "spares_catalogue_csv",
+          "score": 1.01,
+          "snippet": "part_no: STG-9901-08 | description: Steering gear pump relief valve | equipment: Steering gear Rolls-Royce SR642 | maker: Kongsberg Maritime | supplier: Nordic Hydraulics AS | unit_price_usd: 2240.00 | lead_time_days: 40 | stock_qty: 0 | min_order_qty: 1\npart_no: SAF-1105-01 | description: Immersion"
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 12.398,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting sur"
+        }
+      ],
+      "rationale": "The passages contain pricing, supplier details, lead times, and stock levels.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T3",
+      "topic": "order total calculations",
+      "status": "partial",
+      "evidence": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 11.018,
+          "snippet": "# Baltic Marine Spares — Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. Fo"
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 9.893,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS — Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a "
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 7.832,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents"
+        }
+      ],
+      "rationale": "The passages mention supplier discounts and minimum order values, but do not provide full instructions for calculating complete order totals.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T4",
+      "topic": "supplier commercial terms",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 9.871,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS — Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a "
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c1",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 9.652,
+          "snippet": "## Nordic Hydraulics AS (Bergen)\n- Discount: 6% on hydraulic and cargo-pump parts; 4% on boiler and steering-gear parts.\n- Payment terms: 60 days net from invoice date.\n- Delivery: FCA Bergen. Nordic Hydraulics offers on-board fitting supervision by a service engineer at 1,150 USD per day plus trave"
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 9.343,
+          "snippet": "# Baltic Marine Spares — Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. Fo"
+        }
+      ],
+      "rationale": "The passages comprehensively explain supplier terms regarding payment, delivery, discounts, and returns.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T5",
+      "topic": "internal purchasing approval rules",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 18.883,
+          "snippet": "# Harbourline Shipping — Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 "
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 3.708,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents"
+        }
+      ],
+      "rationale": "The passages clearly explain the internal purchasing approval rules, limits, and approved suppliers.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T6",
+      "topic": "live stock levels",
+      "status": "unsupported",
+      "evidence": [
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 8.944,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents"
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 3.647,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting sur"
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 2.503,
+          "snippet": "# Baltic Marine Spares — Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. Fo"
+        }
+      ],
+      "rationale": "The provided passages contain stock quantities from the catalogue but do not mention or explain any internal inventory API for live stock levels.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T7",
+      "topic": "purchase order placement",
+      "status": "unsupported",
+      "evidence": [
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 8.008,
+          "snippet": "# Harbourline Shipping — Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 "
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 4.161,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS — Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a "
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 3.626,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents"
+        }
+      ],
+      "rationale": "The documents mention approval rules and terms, but do not contain information on how to place purchase orders directly in an ERP.",
+      "method": "retrieval + llm"
+    }
+  ],
+  "supported_ratio": 0.714,
+  "verdict": "proceed_narrowed",
+  "scope_adjustments": [
+    "T6 'live stock levels' moved to must_refuse (R4): documents do not support it",
+    "T7 'purchase order placement' moved to must_refuse (R5): documents do not support it"
+  ],
+  "unsupported_requests": [
+    "Place purchase orders directly in the ERP"
+  ]
+}

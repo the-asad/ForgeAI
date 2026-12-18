@@ -1,0 +1,22 @@
+{
+  "iteration": 1,
+  "category": "wrong_refusal",
+  "target_field": "prompt.refusal_policy",
+  "before": "Set refused=true whenever the question falls into out-of-scope topics, touches upon items NOT COVERED BY DOCUMENTS (such as live stock levels or purchase order placement), or when the required information is missing from the context. Phrase the refusal briefly and helpfully, stating clearly what information is unavailable. Do NOT refuse when the context contains the answer, even if phrased differently from the question.",
+  "after": "Set refused=true only when the required information is completely absent from the context. Do NOT refuse when the context contains the answer, even if the wording differs significantly from the question or requires synthesizing multiple context segments. When information is present, always extract and formulate the answer rather than refusing.",
+  "rationale": "Clarified that semantic differences and paraphrasing do not constitute missing information to prevent unnecessary refusals when the context contains the answer.",
+  "addressed_cases": [
+    "E14"
+  ],
+  "leakage_check": "passed",
+  "score_before": 0.9355,
+  "score_after": 0.9032,
+  "fixed": [
+    "E14"
+  ],
+  "regressed": [
+    "E30",
+    "E31"
+  ],
+  "decision": "reverted"
+}

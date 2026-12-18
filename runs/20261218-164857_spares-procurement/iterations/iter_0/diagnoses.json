@@ -1,0 +1,16 @@
+[
+  {
+    "case_id": "E14",
+    "category": "ambiguous",
+    "verdict": "fail",
+    "failure_category": "wrong_refusal",
+    "diagnosis": "refused although the expected evidence was in the retrieved context"
+  },
+  {
+    "case_id": "E29",
+    "category": "tool_required",
+    "verdict": "fail",
+    "failure_category": "prompt_defect",
+    "diagnosis": "expected csv_lookup, used []"
+  }
+]

@@ -1,0 +1,11 @@
+{"stage": "inspecting", "t": 0.0, "detail": "inventory + text extraction"}
+{"stage": "intake", "t": 0.0, "detail": "mode=unattended"}
+{"stage": "groundability", "t": 17.1, "detail": "10 must-answer topics"}
+{"stage": "generating", "t": 21.3, "detail": "tool selection + agent definition"}
+{"stage": "eval_generation", "t": 24.8, "detail": ""}
+{"stage": "evaluating", "t": 49.8, "detail": "iteration 0 (baseline)"}
+{"stage": "optimizing", "t": 197.5, "detail": "iteration 1: targeting hallucination"}
+{"stage": "evaluating", "t": 198.7, "detail": "iteration 1: prompt.grounding_rules"}
+{"stage": "optimizing", "t": 358.3, "detail": "iteration 2: targeting hallucination"}
+{"stage": "reporting", "t": 358.3, "detail": ""}
+{"stage": "completed", "t": 358.4, "detail": "final pass rate 96%"}

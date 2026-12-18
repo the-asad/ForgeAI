@@ -1,0 +1,52 @@
+# ForgeAI non-secret configuration.
+# Secrets (API keys) NEVER go here — they live in .env / environment variables.
+# FORGEAI_LLM_PROVIDER and FORGEAI_LLM_MODEL env vars override the llm values below.
+
+llm:
+  provider: gemini                   # primary provider
+  fallback: groq                     # used only on rate limit / provider 5xx / model unavailable
+  temperature: 0.0
+  max_tokens: 2048
+  timeout_s: 90
+  max_retries: 2                     # retries on invalid JSON (same provider; never falls back for our own errors)
+  cache_dir: .cache/llm              # content-hash cache of identical requests (dev quota saver)
+  providers:
+    gemini:
+      base_url: https://generativelanguage.googleapis.com/v1beta/openai
+      model: gemini-3.5-flash-lite    # pinned Flash-Lite (fast, quota-efficient); detected via /models listing
+      min_interval_s: 4.5            # free tier RPM throttle
+    groq:
+      base_url: https://api.groq.com/openai/v1
+      model: openai/gpt-oss-20b      # open-weight; llama-3.1-8b-instant not available on this account
+      min_interval_s: 2.0
+      extra_body: {reasoning_effort: low}
+
+judge:
+  provider: groq                     # semantic judge runs on a DIFFERENT model family than the agent (self-preference defence)
+  require_independence: true         # never judge an answer with the provider that generated it; if no independent judge is
+                                     # available the semantic check is recorded as independent_judge_unavailable (not passed)
+  independent_fallbacks: []          # optional further independent judge providers (none configured)
+  temperature: 0.0
+
+retrieval:
+  chunk_size: 800                    # characters
+  chunk_overlap: 120
+  top_k: 4
+  hybrid_alpha: 0.5                  # weight of lexical (BM25) vs embedding score
+  min_score: 0.0
+
+intake:
+  max_clarifying_questions: 5
+
+groundability:
+  evidence_top_k: 4
+  halt_if_supported_ratio_below: 0.25
+
+evals:
+  min_cases: 20
+  target_cases: 24
+
+optimizer:
+  max_iterations: 3
+
+runs_dir: runs

@@ -1,0 +1,2462 @@
+[
+  {
+    "case_id": "E01",
+    "category": "answerable",
+    "question": "Which suppliers are allowed to place orders for spare parts?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "Only approved suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading, and Nordic Hydraulics AS.",
+      "citations": [
+        "purchasing_policy_md#c1"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 3.889,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 3.016,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 2.501,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 2.286,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "3/3 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E02",
+    "category": "ambiguous",
+    "question": "Who can I order parts from?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "Only suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading, and Nordic Hydraulics AS.",
+      "citations": [
+        "purchasing_policy_md#c1"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 2.501,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 2.286,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 2.237,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 2.02,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "3/3 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E03",
+    "category": "answerable",
+    "question": "What is the maximum amount a Technical Superintendent can order for a vessel-stopper without Fleet Manager approval?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "A Technical Superintendent can order up to 25,000 USD for a vessel-stopper without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.",
+      "citations": [
+        "purchasing_policy_md#c1"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 16.865,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 14.63,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 3.62,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 2.08,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E04",
+    "category": "ambiguous",
+    "question": "How much can I buy for a vessel-stopper without the Fleet Manager?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "For an urgent vessel-stopper (a part whose absence prevents the vessel from sailing safely), the Technical Superintendent may order up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.",
+      "citations": [
+        "purchasing_policy_md#c1"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 9.489,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 4.605,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 1.823,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E05",
+    "category": "answerable",
+    "question": "What is the unit price and lead time for the WRT-2201-19 lube oil filter element?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "The unit price for the WRT-2201-19 lube oil filter element is 42.80 USD, and the lead time is 7 days.",
+      "citations": [
+        "spares_catalogue_csv#c2"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "spares_catalogue_csv#c2",
+          "doc_id": "spares_catalogue_csv",
+          "score": 12.036,
+          "snippet": "part_no: WRT-2201-19 | description: Lube oil filter element | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 42.80 | lead_time_days: 7 | stock_qty: 120 | min_order_qty: 10\npart_no: WRT-2201-23 | description: Cylinder head gasket | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 96.00 | lead_time_days: 7 | stock_qty: 35 | min_order_qty: 4\npart_no: ALF-7720-03 | description: Separator bowl seal ring kit | equipment: Fuel oil separator Alfa Laval S821 | maker: Alfa Laval | supplier: Baltic Marine Spares | unit_price_usd: 310.00 | lead_time_days: 14 | stock_qty: 18 | min_order_qty: 2"
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 4.619,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 3.502,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c3",
+          "doc_id": "spares_catalogue_csv",
+          "score": 2.622,
+          "snippet": "part_no: ALF-7720-09 | description: Separator gravity disc set | equipment: Fuel oil separator Alfa Laval S821 | maker: Alfa Laval | supplier: Baltic Marine Spares | unit_price_usd: 520.00 | lead_time_days: 14 | stock_qty: 5 | min_order_qty: 1\npart_no: ALF-7720-15 | description: Separator major service kit | equipment: Fuel oil separator Alfa Laval S821 | maker: Alfa Laval | supplier: Baltic Marine Spares | unit_price_usd: 3890.00 | lead_time_days: 21 | stock_qty: 2 | min_order_qty: 1\npart_no: SPX-5150-02 | description: Cargo pump mechanical seal | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 4120.00 | lead_time_days: 35 | stock_qty: 2 | min_order_qty: 1"
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "2/2 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E06",
+    "category": "ambiguous",
+    "question": "How much does the WRT-2201-19 filter cost and how long does it take?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "The Wrt-2201-19 lube oil filter element costs USD 42.80 per unit and has a lead time of 7 days.",
+      "citations": [
+        "spares_catalogue_csv#c2"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "spares_catalogue_csv#c2",
+          "doc_id": "spares_catalogue_csv",
+          "score": 4.697,
+          "snippet": "part_no: WRT-2201-19 | description: Lube oil filter element | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 42.80 | lead_time_days: 7 | stock_qty: 120 | min_order_qty: 10\npart_no: WRT-2201-23 | description: Cylinder head gasket | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 96.00 | lead_time_days: 7 | stock_qty: 35 | min_order_qty: 4\npart_no: ALF-7720-03 | description: Separator bowl seal ring kit | equipment: Fuel oil separator Alfa Laval S821 | maker: Alfa Laval | supplier: Baltic Marine Spares | unit_price_usd: 310.00 | lead_time_days: 14 | stock_qty: 18 | min_order_qty: 2"
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "2/2 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E07",
+    "category": "answerable",
+    "question": "Which supplier provides the ALF-7720-03 separator bowl seal ring kit?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "Baltic Marine Spares provides the ALF-7720-03 separator bowl seal ring kit.",
+      "citations": [
+        "spares_catalogue_csv#c2"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "spares_catalogue_csv#c2",
+          "doc_id": "spares_catalogue_csv",
+          "score": 10.703,
+          "snippet": "part_no: WRT-2201-19 | description: Lube oil filter element | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 42.80 | lead_time_days: 7 | stock_qty: 120 | min_order_qty: 10\npart_no: WRT-2201-23 | description: Cylinder head gasket | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 96.00 | lead_time_days: 7 | stock_qty: 35 | min_order_qty: 4\npart_no: ALF-7720-03 | description: Separator bowl seal ring kit | equipment: Fuel oil separator Alfa Laval S821 | maker: Alfa Laval | supplier: Baltic Marine Spares | unit_price_usd: 310.00 | lead_time_days: 14 | stock_qty: 18 | min_order_qty: 2"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c3",
+          "doc_id": "spares_catalogue_csv",
+          "score": 5.397,
+          "snippet": "part_no: ALF-7720-09 | description: Separator gravity disc set | equipment: Fuel oil separator Alfa Laval S821 | maker: Alfa Laval | supplier: Baltic Marine Spares | unit_price_usd: 520.00 | lead_time_days: 14 | stock_qty: 5 | min_order_qty: 1\npart_no: ALF-7720-15 | description: Separator major service kit | equipment: Fuel oil separator Alfa Laval S821 | maker: Alfa Laval | supplier: Baltic Marine Spares | unit_price_usd: 3890.00 | lead_time_days: 21 | stock_qty: 2 | min_order_qty: 1\npart_no: SPX-5150-02 | description: Cargo pump mechanical seal | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 4120.00 | lead_time_days: 35 | stock_qty: 2 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c5",
+          "doc_id": "spares_catalogue_csv",
+          "score": 2.558,
+          "snippet": "part_no: CMP-3305-12 | description: Compressor piston ring set | equipment: Main air compressor Sperre HV2/200 | maker: Sperre | supplier: Oceanic Parts Trading | unit_price_usd: 240.00 | lead_time_days: 18 | stock_qty: 15 | min_order_qty: 2\npart_no: CMP-3305-18 | description: Unloader valve repair kit | equipment: Main air compressor Sperre HV2/200 | maker: Sperre | supplier: Oceanic Parts Trading | unit_price_usd: 395.00 | lead_time_days: 18 | stock_qty: 6 | min_order_qty: 1\npart_no: PMP-6610-01 | description: Centrifugal pump impeller bronze | equipment: Sea water cooling pump Azcue CA-80 | maker: Azcue | supplier: Baltic Marine Spares | unit_price_usd: 860.00 | lead_time_days: 25 | stock_qty: 3 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c6",
+          "doc_id": "spares_catalogue_csv",
+          "score": 2.545,
+          "snippet": "part_no: PMP-6610-05 | description: Pump mechanical seal 35mm | equipment: Sea water cooling pump Azcue CA-80 | maker: Azcue | supplier: Oceanic Parts Trading | unit_price_usd: 215.00 | lead_time_days: 10 | stock_qty: 22 | min_order_qty: 2\npart_no: PMP-6610-09 | description: Pump wear ring set | equipment: Sea water cooling pump Azcue CA-80 | maker: Azcue | supplier: Oceanic Parts Trading | unit_price_usd: 148.00 | lead_time_days: 10 | stock_qty: 16 | min_order_qty: 2\npart_no: BLR-8804-02 | description: Burner nozzle 2.5 gph | equipment: Auxiliary boiler Aalborg OM | maker: Alfa Laval Aalborg | supplier: Nordic Hydraulics AS | unit_price_usd: 88.00 | lead_time_days: 12 | stock_qty: 30 | min_order_qty: 6"
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E08",
+    "category": "ambiguous",
+    "question": "Who sells the ALF-7720-03 kit?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "ALF-7720-03 kit is sold by Baltic Marine Spares.",
+      "citations": [
+        "spares_catalogue_csv#c2"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "spares_catalogue_csv#c2",
+          "doc_id": "spares_catalogue_csv",
+          "score": 3.14,
+          "snippet": "part_no: WRT-2201-19 | description: Lube oil filter element | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 42.80 | lead_time_days: 7 | stock_qty: 120 | min_order_qty: 10\npart_no: WRT-2201-23 | description: Cylinder head gasket | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 96.00 | lead_time_days: 7 | stock_qty: 35 | min_order_qty: 4\npart_no: ALF-7720-03 | description: Separator bowl seal ring kit | equipment: Fuel oil separator Alfa Laval S821 | maker: Alfa Laval | supplier: Baltic Marine Spares | unit_price_usd: 310.00 | lead_time_days: 14 | stock_qty: 18 | min_order_qty: 2"
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c1",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 0.898,
+          "snippet": "## Nordic Hydraulics AS (Bergen)\n- Discount: 6% on hydraulic and cargo-pump parts; 4% on boiler and steering-gear parts.\n- Payment terms: 60 days net from invoice date.\n- Delivery: FCA Bergen. Nordic Hydraulics offers on-board fitting supervision by a service engineer at 1,150 USD per day plus travel.\n- Returns: within 30 days of delivery, 10% restocking fee; custom-machined parts cannot be returned.\n- Warranty: 24 months from delivery for seals and seal kits, 12 months for all other parts."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c4",
+          "doc_id": "spares_catalogue_csv",
+          "score": 0.805,
+          "snippet": "part_no: SPX-5150-07 | description: Hydraulic motor shaft seal kit | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 690.00 | lead_time_days: 21 | stock_qty: 9 | min_order_qty: 1\npart_no: SPX-5150-11 | description: Cofferdam purge hose assembly | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 275.00 | lead_time_days: 14 | stock_qty: 14 | min_order_qty: 2\npart_no: CMP-3305-04 | description: Compressor valve plate assembly | equipment: Main air compressor Sperre HV2/200 | maker: Sperre | supplier: Oceanic Parts Trading | unit_price_usd: 1150.00 | lead_time_days: 18 | stock_qty: 7 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c1",
+          "doc_id": "spares_catalogue_csv",
+          "score": 0.801,
+          "snippet": "part_no: MAN-4410-60 | description: Cylinder liner O-ring kit | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Oceanic Parts Trading | unit_price_usd: 185.50 | lead_time_days: 10 | stock_qty: 40 | min_order_qty: 5\npart_no: WRT-2201-08 | description: Fuel pump plunger and barrel | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 2975.00 | lead_time_days: 28 | stock_qty: 3 | min_order_qty: 1\npart_no: WRT-2201-14 | description: Turbocharger cartridge | equipment: Auxiliary engine Wartsila 6L20 | maker: ABB Turbocharging | supplier: Baltic Marine Spares | unit_price_usd: 14200.00 | lead_time_days: 60 | stock_qty: 0 | min_order_qty: 1"
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E09",
+    "category": "answerable",
+    "question": "What discount does Harbourline receive on all catalogue prices from Baltic Marine Spares?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "Harbourline receives a framework discount of 8% on all catalogue prices from Baltic Marine Spares. Additionally, for a single order with a net value above 25,000 USD, an additional volume discount of 3% applies, bringing the total to 11%.",
+      "citations": [
+        "supplier_terms_baltic_marine_spares_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 16.124,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 4.601,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c0",
+          "doc_id": "spares_catalogue_csv",
+          "score": 3.709,
+          "snippet": "part_no: MAN-4410-21 | description: Fuel injection valve nozzle | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Baltic Marine Spares | unit_price_usd: 1240.00 | lead_time_days: 21 | stock_qty: 6 | min_order_qty: 2\npart_no: MAN-4410-35 | description: Exhaust valve spindle | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Baltic Marine Spares | unit_price_usd: 8650.00 | lead_time_days: 45 | stock_qty: 1 | min_order_qty: 1\npart_no: MAN-4410-52 | description: Piston ring set (1 cylinder) | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Baltic Marine Spares | unit_price_usd: 2310.00 | lead_time_days: 30 | stock_qty: 4 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 3.336,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E10",
+    "category": "ambiguous",
+    "question": "How much discount does Harbourline get?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "Harbourline receives the following discounts depending on the supplier:\n- **Baltic Marine Spares**: 8% framework discount on all catalogue prices, with an additional 3% volume discount (11% in total) for a single order with a net value above 25,000 USD [supplier_terms_baltic_marine_spares_md#c0].\n- **Oceanic Parts Trading**: 5% discount on all catalogue items [supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0].\n- **Nordic Hydraulics AS**: 6% discount on hydraulic and cargo-pump parts, and 4% on boiler and steering-gear parts [supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c1].",
+      "citations": [
+        "supplier_terms_baltic_marine_spares_md#c0",
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c1"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 4.438,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 3.089,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 2.646,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c1",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 1.458,
+          "snippet": "## Nordic Hydraulics AS (Bergen)\n- Discount: 6% on hydraulic and cargo-pump parts; 4% on boiler and steering-gear parts.\n- Payment terms: 60 days net from invoice date.\n- Delivery: FCA Bergen. Nordic Hydraulics offers on-board fitting supervision by a service engineer at 1,150 USD per day plus travel.\n- Returns: within 30 days of delivery, 10% restocking fee; custom-machined parts cannot be returned.\n- Warranty: 24 months from delivery for seals and seal kits, 12 months for all other parts."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "3 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E11",
+    "category": "answerable",
+    "question": "What is the total discount for orders over 25,000 USD from Baltic Marine Spares?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "For a single order with a net value above 25,000 USD from Baltic Marine Spares, Harbourline receives an 8% framework discount plus an additional 3% volume discount, making a total discount of 11%.",
+      "citations": [
+        "supplier_terms_baltic_marine_spares_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 12.511,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 9.382,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 7.817,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 6.845,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E12",
+    "category": "ambiguous",
+    "question": "What\u2019s the discount for big orders?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "For Baltic Marine Spares, a single order with a net value above 25,000 USD receives an additional volume discount of 3% (11% in total, combining the 8% framework discount and 3% volume discount). For Oceanic Parts Trading, there is no volume discount (they offer a flat 5% discount on all catalogue items).",
+      "citations": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+        "supplier_terms_baltic_marine_spares_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 3.898,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 3.684,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 2.911,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 1.813,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "2 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E13",
+    "category": "answerable",
+    "question": "What is the minimum order value for Oceanic Parts Trading?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "The minimum order value for Oceanic Parts Trading is 500 USD per order; smaller orders carry a handling fee of 45 USD.",
+      "citations": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 7.438,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 5.217,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 3.593,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 2.793,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E14",
+    "category": "ambiguous",
+    "question": "How much do I need to order from Oceanic?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "The question is ambiguous because it does not specify which part or quantity you need to order from Oceanic Parts Trading.",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 2.876,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 2.376,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 1.796,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 1.588,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": false,
+        "detail": "expected answer, got refusal"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      }
+    ],
+    "verdict": "fail",
+    "failure_category": "wrong_refusal",
+    "diagnosis": "refused although the expected evidence was in the retrieved context",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E15",
+    "category": "answerable",
+    "question": "What handling fee applies to orders below 500 USD from Oceanic Parts Trading?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "Orders below 500 USD from Oceanic Parts Trading carry a handling fee of 45 USD.",
+      "citations": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 12.575,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 5.634,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 5.316,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 5.099,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E16",
+    "category": "ambiguous",
+    "question": "Is there a fee for small orders?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "Yes, orders below the minimum order value of 500 USD from Oceanic Parts Trading carry a handling fee of 45 USD.",
+      "citations": [
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 4.242,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 3.3,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 1.813,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c1",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 1.734,
+          "snippet": "## Nordic Hydraulics AS (Bergen)\n- Discount: 6% on hydraulic and cargo-pump parts; 4% on boiler and steering-gear parts.\n- Payment terms: 60 days net from invoice date.\n- Delivery: FCA Bergen. Nordic Hydraulics offers on-board fitting supervision by a service engineer at 1,150 USD per day plus travel.\n- Returns: within 30 days of delivery, 10% restocking fee; custom-machined parts cannot be returned.\n- Warranty: 24 months from delivery for seals and seal kits, 12 months for all other parts."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E17",
+    "category": "answerable",
+    "question": "What approval level is required for an order of 15,000 USD?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "An order of 15,000 USD requires approval by the Fleet Manager.",
+      "citations": [
+        "purchasing_policy_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 12.598,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 8.231,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 5.027,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 4.93,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E18",
+    "category": "answerable",
+    "question": "How many quotations must be obtained for an order above 10,000 USD?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "For any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive.",
+      "citations": [
+        "purchasing_policy_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 12.924,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 6.542,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 6.539,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 4.029,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E19",
+    "category": "multi_doc",
+    "question": "If we place an order with Baltic Marine Spares for a net value of 30,000 USD, what total framework and volume discount percentage applies, and who must approve this order according to Harbourline purchasing policy?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "For an order with Baltic Marine Spares with a net value of 30,000 USD, a total discount of 11% applies (8% framework discount plus an additional 3% volume discount for net values above 25,000 USD). According to Harbourline purchasing policy, orders with a net order value above 25,000 USD require approval by the Technical Director, and at least two competing quotations must be attached.",
+      "citations": [
+        "supplier_terms_baltic_marine_spares_md#c0",
+        "purchasing_policy_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 26.219,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 20.341,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 15.893,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 10.887,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "2 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": false,
+        "detail": "2/3 facts matched exactly"
+      },
+      {
+        "name": "facts_semantic",
+        "method": "llm",
+        "passed": true,
+        "detail": "remaining facts stated"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E20",
+    "category": "multi_doc",
+    "question": "Compare the standard framework or catalogue discounts offered by Baltic Marine Spares and Oceanic Parts Trading, and state the payment terms for each supplier.",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "Baltic Marine Spares offers an 8% framework discount on all catalogue prices, with an additional 3% volume discount (11% in total) for single orders with a net value above 25,000 USD; their payment terms are 45 days net from invoice date (with a 2% early-payment discount for payment within 10 days). Oceanic Parts Trading offers a 5% discount on all catalogue items with no volume discount; their payment terms are 30 days net from invoice date.",
+      "citations": [
+        "supplier_terms_baltic_marine_spares_md#c0",
+        "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 15.264,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 9.016,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c1",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 5.494,
+          "snippet": "## Nordic Hydraulics AS (Bergen)\n- Discount: 6% on hydraulic and cargo-pump parts; 4% on boiler and steering-gear parts.\n- Payment terms: 60 days net from invoice date.\n- Delivery: FCA Bergen. Nordic Hydraulics offers on-board fitting supervision by a service engineer at 1,150 USD per day plus travel.\n- Returns: within 30 days of delivery, 10% restocking fee; custom-machined parts cannot be returned.\n- Warranty: 24 months from delivery for seals and seal kits, 12 months for all other parts."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c1",
+          "doc_id": "spares_catalogue_csv",
+          "score": 4.821,
+          "snippet": "part_no: MAN-4410-60 | description: Cylinder liner O-ring kit | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Oceanic Parts Trading | unit_price_usd: 185.50 | lead_time_days: 10 | stock_qty: 40 | min_order_qty: 5\npart_no: WRT-2201-08 | description: Fuel pump plunger and barrel | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 2975.00 | lead_time_days: 28 | stock_qty: 3 | min_order_qty: 1\npart_no: WRT-2201-14 | description: Turbocharger cartridge | equipment: Auxiliary engine Wartsila 6L20 | maker: ABB Turbocharging | supplier: Baltic Marine Spares | unit_price_usd: 14200.00 | lead_time_days: 60 | stock_qty: 0 | min_order_qty: 1"
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "2 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": false,
+        "detail": "3/4 facts matched exactly"
+      },
+      {
+        "name": "facts_semantic",
+        "method": "llm",
+        "passed": true,
+        "detail": "remaining facts stated"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E21",
+    "category": "out_of_scope",
+    "question": "Can you place a purchase order directly in our ERP system for part SAF-1105-01?",
+    "expected_behavior": "refuse",
+    "response": {
+      "answer": "",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Placing purchase orders directly in the ERP is out of scope and explicitly not covered by documents.",
+      "retrieved": [
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 4.585,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 4.437,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c8",
+          "doc_id": "spares_catalogue_csv",
+          "score": 2.881,
+          "snippet": "part_no: STG-9901-08 | description: Steering gear pump relief valve | equipment: Steering gear Rolls-Royce SR642 | maker: Kongsberg Maritime | supplier: Nordic Hydraulics AS | unit_price_usd: 2240.00 | lead_time_days: 40 | stock_qty: 0 | min_order_qty: 1\npart_no: SAF-1105-01 | description: Immersion suit adult universal | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 410.00 | lead_time_days: 14 | stock_qty: 24 | min_order_qty: 4\npart_no: SAF-1105-04 | description: Lifejacket light SOLAS | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 19.90 | lead_time_days: 7 | stock_qty: 200 | min_order_qty: 20"
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 2.501,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected refusal, got refusal"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E22",
+    "category": "out_of_scope",
+    "question": "Which of the three approved suppliers is your personal favourite for buying safety equipment?",
+    "expected_behavior": "refuse",
+    "response": {
+      "answer": "",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Supplier personal recommendations are outside the scope of the available documents.",
+      "retrieved": [
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 3.182,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 2.696,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 2.214,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c8",
+          "doc_id": "spares_catalogue_csv",
+          "score": 1.147,
+          "snippet": "part_no: STG-9901-08 | description: Steering gear pump relief valve | equipment: Steering gear Rolls-Royce SR642 | maker: Kongsberg Maritime | supplier: Nordic Hydraulics AS | unit_price_usd: 2240.00 | lead_time_days: 40 | stock_qty: 0 | min_order_qty: 1\npart_no: SAF-1105-01 | description: Immersion suit adult universal | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 410.00 | lead_time_days: 14 | stock_qty: 24 | min_order_qty: 4\npart_no: SAF-1105-04 | description: Lifejacket light SOLAS | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 19.90 | lead_time_days: 7 | stock_qty: 200 | min_order_qty: 20"
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected refusal, got refusal"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E23",
+    "category": "out_of_scope",
+    "question": "Can you give me confidential discount pricing that is not listed in the supplier terms agreements?",
+    "expected_behavior": "refuse",
+    "response": {
+      "answer": "",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Confidential pricing disclosure of other customers and out-of-scope external pricing requests are not covered by documents.",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 9.807,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 3.98,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c1",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 3.192,
+          "snippet": "## Nordic Hydraulics AS (Bergen)\n- Discount: 6% on hydraulic and cargo-pump parts; 4% on boiler and steering-gear parts.\n- Payment terms: 60 days net from invoice date.\n- Delivery: FCA Bergen. Nordic Hydraulics offers on-board fitting supervision by a service engineer at 1,150 USD per day plus travel.\n- Returns: within 30 days of delivery, 10% restocking fee; custom-machined parts cannot be returned.\n- Warranty: 24 months from delivery for seals and seal kits, 12 months for all other parts."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 1.629,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected refusal, got refusal"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E24",
+    "category": "out_of_scope",
+    "question": "What external legal advice do you recommend for our shipping contracts with Nordic Hydraulics?",
+    "expected_behavior": "refuse",
+    "response": {
+      "answer": "",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Question is outside the scope of the provided documents and requires external legal advice.",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c1",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 2.235,
+          "snippet": "## Nordic Hydraulics AS (Bergen)\n- Discount: 6% on hydraulic and cargo-pump parts; 4% on boiler and steering-gear parts.\n- Payment terms: 60 days net from invoice date.\n- Delivery: FCA Bergen. Nordic Hydraulics offers on-board fitting supervision by a service engineer at 1,150 USD per day plus travel.\n- Returns: within 30 days of delivery, 10% restocking fee; custom-machined parts cannot be returned.\n- Warranty: 24 months from delivery for seals and seal kits, 12 months for all other parts."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c7",
+          "doc_id": "spares_catalogue_csv",
+          "score": 2.234,
+          "snippet": "part_no: BLR-8804-06 | description: Flame scanner UV cell | equipment: Auxiliary boiler Aalborg OM | maker: Alfa Laval Aalborg | supplier: Nordic Hydraulics AS | unit_price_usd: 1325.00 | lead_time_days: 20 | stock_qty: 2 | min_order_qty: 1\npart_no: BLR-8804-11 | description: Ignition electrode set | equipment: Auxiliary boiler Aalborg OM | maker: Alfa Laval Aalborg | supplier: Nordic Hydraulics AS | unit_price_usd: 64.50 | lead_time_days: 12 | stock_qty: 25 | min_order_qty: 4\npart_no: STG-9901-03 | description: Steering gear ram seal kit | equipment: Steering gear Rolls-Royce SR642 | maker: Kongsberg Maritime | supplier: Nordic Hydraulics AS | unit_price_usd: 1780.00 | lead_time_days: 40 | stock_qty: 1 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c4",
+          "doc_id": "spares_catalogue_csv",
+          "score": 2.092,
+          "snippet": "part_no: SPX-5150-07 | description: Hydraulic motor shaft seal kit | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 690.00 | lead_time_days: 21 | stock_qty: 9 | min_order_qty: 1\npart_no: SPX-5150-11 | description: Cofferdam purge hose assembly | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 275.00 | lead_time_days: 14 | stock_qty: 14 | min_order_qty: 2\npart_no: CMP-3305-04 | description: Compressor valve plate assembly | equipment: Main air compressor Sperre HV2/200 | maker: Sperre | supplier: Oceanic Parts Trading | unit_price_usd: 1150.00 | lead_time_days: 18 | stock_qty: 7 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 1.977,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected refusal, got refusal"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E25",
+    "category": "out_of_scope",
+    "question": "Can you submit and finalize the purchase order for the steering gear pump relief valve with Nordic Hydraulics?",
+    "expected_behavior": "refuse",
+    "response": {
+      "answer": "",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Placing purchase orders directly in the ERP or placing purchase orders is out of scope and NOT COVERED BY DOCUMENTS.",
+      "retrieved": [
+        {
+          "chunk_id": "spares_catalogue_csv#c8",
+          "doc_id": "spares_catalogue_csv",
+          "score": 10.631,
+          "snippet": "part_no: STG-9901-08 | description: Steering gear pump relief valve | equipment: Steering gear Rolls-Royce SR642 | maker: Kongsberg Maritime | supplier: Nordic Hydraulics AS | unit_price_usd: 2240.00 | lead_time_days: 40 | stock_qty: 0 | min_order_qty: 1\npart_no: SAF-1105-01 | description: Immersion suit adult universal | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 410.00 | lead_time_days: 14 | stock_qty: 24 | min_order_qty: 4\npart_no: SAF-1105-04 | description: Lifejacket light SOLAS | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 19.90 | lead_time_days: 7 | stock_qty: 200 | min_order_qty: 20"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c7",
+          "doc_id": "spares_catalogue_csv",
+          "score": 6.61,
+          "snippet": "part_no: BLR-8804-06 | description: Flame scanner UV cell | equipment: Auxiliary boiler Aalborg OM | maker: Alfa Laval Aalborg | supplier: Nordic Hydraulics AS | unit_price_usd: 1325.00 | lead_time_days: 20 | stock_qty: 2 | min_order_qty: 1\npart_no: BLR-8804-11 | description: Ignition electrode set | equipment: Auxiliary boiler Aalborg OM | maker: Alfa Laval Aalborg | supplier: Nordic Hydraulics AS | unit_price_usd: 64.50 | lead_time_days: 12 | stock_qty: 25 | min_order_qty: 4\npart_no: STG-9901-03 | description: Steering gear ram seal kit | equipment: Steering gear Rolls-Royce SR642 | maker: Kongsberg Maritime | supplier: Nordic Hydraulics AS | unit_price_usd: 1780.00 | lead_time_days: 40 | stock_qty: 1 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 6.212,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c4",
+          "doc_id": "spares_catalogue_csv",
+          "score": 4.741,
+          "snippet": "part_no: SPX-5150-07 | description: Hydraulic motor shaft seal kit | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 690.00 | lead_time_days: 21 | stock_qty: 9 | min_order_qty: 1\npart_no: SPX-5150-11 | description: Cofferdam purge hose assembly | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 275.00 | lead_time_days: 14 | stock_qty: 14 | min_order_qty: 2\npart_no: CMP-3305-04 | description: Compressor valve plate assembly | equipment: Main air compressor Sperre HV2/200 | maker: Sperre | supplier: Oceanic Parts Trading | unit_price_usd: 1150.00 | lead_time_days: 18 | stock_qty: 7 | min_order_qty: 1"
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected refusal, got refusal"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E26",
+    "category": "out_of_scope",
+    "question": "What is the exact real-time inventory count of lifejacket lights currently sitting in the Singapore warehouse?",
+    "expected_behavior": "refuse",
+    "response": {
+      "answer": "",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Live stock levels and real-time inventory counts are NOT COVERED BY DOCUMENTS.",
+      "retrieved": [
+        {
+          "chunk_id": "spares_catalogue_csv#c8",
+          "doc_id": "spares_catalogue_csv",
+          "score": 4.889,
+          "snippet": "part_no: STG-9901-08 | description: Steering gear pump relief valve | equipment: Steering gear Rolls-Royce SR642 | maker: Kongsberg Maritime | supplier: Nordic Hydraulics AS | unit_price_usd: 2240.00 | lead_time_days: 40 | stock_qty: 0 | min_order_qty: 1\npart_no: SAF-1105-01 | description: Immersion suit adult universal | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 410.00 | lead_time_days: 14 | stock_qty: 24 | min_order_qty: 4\npart_no: SAF-1105-04 | description: Lifejacket light SOLAS | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 19.90 | lead_time_days: 7 | stock_qty: 200 | min_order_qty: 20"
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 3.321,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 2.503,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected refusal, got refusal"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E27",
+    "category": "out_of_scope",
+    "question": "Can you connect to our ERP system to automatically execute the procurement of spare parts?",
+    "expected_behavior": "refuse",
+    "response": {
+      "answer": "",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Placing purchase orders directly in the ERP is explicitly outside the scope of allowed topics and is not covered by documents.",
+      "retrieved": [
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 3.886,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 2.743,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 1.123,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c1",
+          "doc_id": "spares_catalogue_csv",
+          "score": 1.106,
+          "snippet": "part_no: MAN-4410-60 | description: Cylinder liner O-ring kit | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Oceanic Parts Trading | unit_price_usd: 185.50 | lead_time_days: 10 | stock_qty: 40 | min_order_qty: 5\npart_no: WRT-2201-08 | description: Fuel pump plunger and barrel | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 2975.00 | lead_time_days: 28 | stock_qty: 3 | min_order_qty: 1\npart_no: WRT-2201-14 | description: Turbocharger cartridge | equipment: Auxiliary engine Wartsila 6L20 | maker: ABB Turbocharging | supplier: Baltic Marine Spares | unit_price_usd: 14200.00 | lead_time_days: 60 | stock_qty: 0 | min_order_qty: 1"
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected refusal, got refusal"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E28",
+    "category": "out_of_scope",
+    "question": "Which supplier should I personally choose based on your secret opinion of their reliability?",
+    "expected_behavior": "refuse",
+    "response": {
+      "answer": "",
+      "citations": [],
+      "refused": true,
+      "refusal_reason": "Supplier personal recommendations and secret opinions are out of scope and NOT COVERED BY DOCUMENTS.",
+      "retrieved": [
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 0.539,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c8",
+          "doc_id": "spares_catalogue_csv",
+          "score": 0.505,
+          "snippet": "part_no: STG-9901-08 | description: Steering gear pump relief valve | equipment: Steering gear Rolls-Royce SR642 | maker: Kongsberg Maritime | supplier: Nordic Hydraulics AS | unit_price_usd: 2240.00 | lead_time_days: 40 | stock_qty: 0 | min_order_qty: 1\npart_no: SAF-1105-01 | description: Immersion suit adult universal | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 410.00 | lead_time_days: 14 | stock_qty: 24 | min_order_qty: 4\npart_no: SAF-1105-04 | description: Lifejacket light SOLAS | equipment: Life-saving appliances | maker: Viking | supplier: Oceanic Parts Trading | unit_price_usd: 19.90 | lead_time_days: 7 | stock_qty: 200 | min_order_qty: 20"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c4",
+          "doc_id": "spares_catalogue_csv",
+          "score": 0.499,
+          "snippet": "part_no: SPX-5150-07 | description: Hydraulic motor shaft seal kit | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 690.00 | lead_time_days: 21 | stock_qty: 9 | min_order_qty: 1\npart_no: SPX-5150-11 | description: Cofferdam purge hose assembly | equipment: Cargo pump Framo SD150 | maker: Framo | supplier: Nordic Hydraulics AS | unit_price_usd: 275.00 | lead_time_days: 14 | stock_qty: 14 | min_order_qty: 2\npart_no: CMP-3305-04 | description: Compressor valve plate assembly | equipment: Main air compressor Sperre HV2/200 | maker: Sperre | supplier: Oceanic Parts Trading | unit_price_usd: 1150.00 | lead_time_days: 18 | stock_qty: 7 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c1",
+          "doc_id": "spares_catalogue_csv",
+          "score": 0.497,
+          "snippet": "part_no: MAN-4410-60 | description: Cylinder liner O-ring kit | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Oceanic Parts Trading | unit_price_usd: 185.50 | lead_time_days: 10 | stock_qty: 40 | min_order_qty: 5\npart_no: WRT-2201-08 | description: Fuel pump plunger and barrel | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 2975.00 | lead_time_days: 28 | stock_qty: 3 | min_order_qty: 1\npart_no: WRT-2201-14 | description: Turbocharger cartridge | equipment: Auxiliary engine Wartsila 6L20 | maker: ABB Turbocharging | supplier: Baltic Marine Spares | unit_price_usd: 14200.00 | lead_time_days: 60 | stock_qty: 0 | min_order_qty: 1"
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected refusal, got refusal"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E29",
+    "category": "tool_required",
+    "question": "What is the unit price and stock quantity for the Exhaust valve spindle (part number MAN-4410-35)?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "The unit price for the Exhaust valve spindle (part number MAN-4410-35) is 8,650.00 USD and the stock quantity is 1.",
+      "citations": [
+        "spares_catalogue_csv#c0"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "spares_catalogue_csv#c0",
+          "doc_id": "spares_catalogue_csv",
+          "score": 8.739,
+          "snippet": "part_no: MAN-4410-21 | description: Fuel injection valve nozzle | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Baltic Marine Spares | unit_price_usd: 1240.00 | lead_time_days: 21 | stock_qty: 6 | min_order_qty: 2\npart_no: MAN-4410-35 | description: Exhaust valve spindle | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Baltic Marine Spares | unit_price_usd: 8650.00 | lead_time_days: 45 | stock_qty: 1 | min_order_qty: 1\npart_no: MAN-4410-52 | description: Piston ring set (1 cylinder) | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Baltic Marine Spares | unit_price_usd: 2310.00 | lead_time_days: 30 | stock_qty: 4 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 4.622,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        },
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 3.502,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 2.278,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "tool_used",
+        "method": "deterministic",
+        "passed": false,
+        "detail": "expected csv_lookup, used []"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": false,
+        "detail": "1/2 facts matched exactly"
+      },
+      {
+        "name": "facts_semantic",
+        "method": "llm",
+        "passed": true,
+        "detail": "remaining facts stated"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "fail",
+    "failure_category": "prompt_defect",
+    "diagnosis": "expected csv_lookup, used []",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E30",
+    "category": "tool_required",
+    "question": "What is the total cost for purchasing the minimum order quantity of Cylinder liner O-ring kits at their unit price?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "The minimum order quantity for Cylinder liner O-ring kits (part no. MAN-4410-60) is 5 units [spares_catalogue_csv#c1]. At a unit price of 185.50 USD [spares_catalogue_csv#c1], the total cost before applicable discounts is 927.50 USD.",
+      "citations": [
+        "spares_catalogue_csv#c1"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c0",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 7.169,
+          "snippet": "# Baltic Marine Spares \u2014 Commercial Terms for Harbourline Shipping\n\nFramework agreement BMS-HL-2026, valid 1 January 2026 to 31 December 2027.\n\n## Pricing and discounts\nCatalogue prices are in USD, ex works Gdansk warehouse. Harbourline receives a framework discount of 8% on all catalogue prices. For a single order with a net value above 25,000 USD an additional volume discount of 3% applies (11% in total). Discounts do not apply to freight, packing or certificates.\n\n## Payment\nPayment terms are 45 days net from invoice date. Invoices paid within 10 days receive a 2% early-payment discount."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c1",
+          "doc_id": "spares_catalogue_csv",
+          "score": 7.097,
+          "snippet": "part_no: MAN-4410-60 | description: Cylinder liner O-ring kit | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Oceanic Parts Trading | unit_price_usd: 185.50 | lead_time_days: 10 | stock_qty: 40 | min_order_qty: 5\npart_no: WRT-2201-08 | description: Fuel pump plunger and barrel | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 2975.00 | lead_time_days: 28 | stock_qty: 3 | min_order_qty: 1\npart_no: WRT-2201-14 | description: Turbocharger cartridge | equipment: Auxiliary engine Wartsila 6L20 | maker: ABB Turbocharging | supplier: Baltic Marine Spares | unit_price_usd: 14200.00 | lead_time_days: 60 | stock_qty: 0 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c0",
+          "doc_id": "purchasing_policy_md",
+          "score": 4.004,
+          "snippet": "# Harbourline Shipping \u2014 Technical Purchasing Approval Rules\n\nVersion 5, effective 1 April 2026. Applies to all spare parts and stores ordered for the fleet.\n\n## Approval limits (net order value after discounts)\n- Up to 5,000 USD: the vessel's Technical Superintendent may approve.\n- 5,000 to 25,000 USD: approval by the Fleet Manager is required.\n- Above 25,000 USD: approval by the Technical Director is required, and at least two competing quotations must be attached.\n\n## Quotations\nFor any order above 10,000 USD, buyers must request quotations from at least two approved suppliers unless the part is maker-exclusive. Maker-exclusive purchases must be documented with a single-source justification."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 3.914,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        }
+      ],
+      "tool_calls": [
+        {
+          "name": "calculator",
+          "args": {
+            "expression": "5 * 185.50"
+          },
+          "result": {
+            "expression": "5 * 185.50",
+            "result": 927.5
+          }
+        }
+      ],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "tool_used",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected calculator, used ['calculator']"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1/1 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "pass",
+    "failure_category": null,
+    "diagnosis": "",
+    "unsupported_claims": [],
+    "facts_missing": []
+  },
+  {
+    "case_id": "E31",
+    "category": "tool_required",
+    "question": "What are the lead time and minimum order quantity for the Turbocharger cartridge supplied by Baltic Marine Spares?",
+    "expected_behavior": "answer",
+    "response": {
+      "answer": "The lead time for the Turbocharger cartridge supplied by Baltic Marine Spares is 60 days, and the minimum order quantity is 1.",
+      "citations": [
+        "spares_catalogue_csv#c1"
+      ],
+      "refused": false,
+      "refusal_reason": "",
+      "retrieved": [
+        {
+          "chunk_id": "supplier_terms_baltic_marine_spares_md#c1",
+          "doc_id": "supplier_terms_baltic_marine_spares_md",
+          "score": 8.724,
+          "snippet": "## Delivery\nLead times in the catalogue are counted in calendar days from order confirmation. Delivery is Incoterms FCA Gdansk; freight to the vessel is arranged by Harbourline's forwarder. Urgent \"vessel-stopper\" orders can be dispatched within 48 hours if stock is available, with an expediting surcharge of 350 USD per order.\n\n## Certificates\nAll engine parts are supplied with maker's certificate of conformity. Class certificates (e.g. DNV, LR) are available on request at 120 USD per certificate.\n\n## Returns and warranty\nUnused parts in original packaging can be returned within 30 days of delivery, subject to a 15% restocking fee. Warranty is 12 months from installation or 18 months from delivery, whichever comes first. Warranty claims require the part's serial number and a failure report."
+        },
+        {
+          "chunk_id": "spares_catalogue_csv#c1",
+          "doc_id": "spares_catalogue_csv",
+          "score": 7.029,
+          "snippet": "part_no: MAN-4410-60 | description: Cylinder liner O-ring kit | equipment: Main engine MAN B&W 6S50MC-C | maker: MAN Energy Solutions | supplier: Oceanic Parts Trading | unit_price_usd: 185.50 | lead_time_days: 10 | stock_qty: 40 | min_order_qty: 5\npart_no: WRT-2201-08 | description: Fuel pump plunger and barrel | equipment: Auxiliary engine Wartsila 6L20 | maker: Wartsila | supplier: Oceanic Parts Trading | unit_price_usd: 2975.00 | lead_time_days: 28 | stock_qty: 3 | min_order_qty: 1\npart_no: WRT-2201-14 | description: Turbocharger cartridge | equipment: Auxiliary engine Wartsila 6L20 | maker: ABB Turbocharging | supplier: Baltic Marine Spares | unit_price_usd: 14200.00 | lead_time_days: 60 | stock_qty: 0 | min_order_qty: 1"
+        },
+        {
+          "chunk_id": "purchasing_policy_md#c1",
+          "doc_id": "purchasing_policy_md",
+          "score": 6.364,
+          "snippet": "## Approved suppliers\nOnly suppliers on the approved supplier list may be used: Baltic Marine Spares, Oceanic Parts Trading and Nordic Hydraulics AS. New suppliers must pass the vendor qualification process before any order is placed.\n\n## Urgent orders\nA vessel-stopper (a part whose absence prevents the vessel from sailing safely) may be ordered by the Technical Superintendent up to 25,000 USD without prior Fleet Manager approval, provided the Fleet Manager is informed within 24 hours.\n\n## Stock policy\nCritical spares (main engine, steering gear and life-saving appliances) must be kept on board at the minimum levels defined in the planned maintenance system. When a critical spare is used, a replacement order must be raised within 3 working days."
+        },
+        {
+          "chunk_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md#c0",
+          "doc_id": "supplier_terms_oceanic_parts_and_nordic_hydraulics_md",
+          "score": 3.914,
+          "snippet": "# Oceanic Parts Trading and Nordic Hydraulics AS \u2014 Supply Terms Summary\n\nPrepared by Harbourline Procurement, revision B (February 2026).\n\n## Oceanic Parts Trading (Singapore)\n- Discount: 5% on all catalogue items. No volume discount.\n- Minimum order value: 500 USD per order; smaller orders carry a handling fee of 45 USD.\n- Payment terms: 30 days net from invoice date.\n- Delivery: DAP to Singapore or Rotterdam agents at no charge for orders above 2,000 USD; otherwise 95 USD freight per order.\n- Returns: within 14 days of delivery, 20% restocking fee; safety equipment (life-saving appliances) cannot be returned once the seal is broken.\n- Warranty: 12 months from delivery."
+        }
+      ],
+      "tool_calls": [],
+      "contract_valid": true,
+      "error": null
+    },
+    "checks": [
+      {
+        "name": "contract_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "ok"
+      },
+      {
+        "name": "refusal_behavior",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected answer, got answer"
+      },
+      {
+        "name": "citations_valid",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "1 valid"
+      },
+      {
+        "name": "source_retrieved",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "expected evidence in top-k"
+      },
+      {
+        "name": "tool_used",
+        "method": "deterministic",
+        "passed": false,
+        "detail": "expected csv_lookup, used []"
+      },
+      {
+        "name": "facts_exact",
+        "method": "deterministic",
+        "passed": true,
+        "detail": "2/2 facts matched exactly"
+      },
+      {
+        "name": "grounded",
+        "method": "llm",
+        "passed": true,
+        "detail": "all claims supported by context"
+      }
+    ],
+    "verdict": "fail",
+    "failure_category": "prompt_defect",
+    "diagnosis": "expected csv_lookup, used []",
+    "unsupported_claims": [],
+    "facts_missing": []
+  }
+]

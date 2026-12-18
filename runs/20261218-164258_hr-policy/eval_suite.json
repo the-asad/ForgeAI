@@ -1,0 +1,546 @@
+{
+  "suite_id": "suite-7",
+  "cases": [
+    {
+      "case_id": "E01",
+      "category": "answerable",
+      "question": "What is the maximum value for gifts that employees can accept without declaring them in the register?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "code_of_conduct_and_working_hours_md"
+      ],
+      "expected_chunks": [
+        "code_of_conduct_and_working_hours_md#c2"
+      ],
+      "key_facts": [
+        "below 75 EUR"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "code_of_conduct_and_working_hours_md#c2",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E02",
+      "category": "ambiguous",
+      "question": "How much can a gift be worth before I have to declare it?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "code_of_conduct_and_working_hours_md"
+      ],
+      "expected_chunks": [
+        "code_of_conduct_and_working_hours_md#c2"
+      ],
+      "key_facts": [
+        "below 75 EUR"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "code_of_conduct_and_working_hours_md#c2",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "What is the maximum value for gifts that employees can accept without declaring them in the register?"
+      }
+    },
+    {
+      "case_id": "E03",
+      "category": "answerable",
+      "question": "How many additional annual leave days do employees with 5 or more years of continuous service receive?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "leave_policy_md"
+      ],
+      "expected_chunks": [
+        "leave_policy_md#c0"
+      ],
+      "key_facts": [
+        "2 additional days (27 days in total)"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "leave_policy_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E04",
+      "category": "ambiguous",
+      "question": "Do I get more vacation days if I've been here over 5 years?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "leave_policy_md"
+      ],
+      "expected_chunks": [
+        "leave_policy_md#c0"
+      ],
+      "key_facts": [
+        "2 additional days (27 days in total)"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "leave_policy_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "How many additional annual leave days do employees with 5 or more years of continuous service receive?"
+      }
+    },
+    {
+      "case_id": "E05",
+      "category": "answerable",
+      "question": "What is the nightly hotel cap in high-cost cities like London and Tokyo?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "travel_and_expenses_md"
+      ],
+      "expected_chunks": [
+        "travel_and_expenses_md#c1"
+      ],
+      "key_facts": [
+        "260 EUR"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "travel_and_expenses_md#c1",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E06",
+      "category": "ambiguous",
+      "question": "What's the hotel budget limit for Tokyo?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "travel_and_expenses_md"
+      ],
+      "expected_chunks": [
+        "travel_and_expenses_md#c1"
+      ],
+      "key_facts": [
+        "260 EUR"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "travel_and_expenses_md#c1",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "What is the nightly hotel cap in high-cost cities like London and Tokyo?"
+      }
+    },
+    {
+      "case_id": "E07",
+      "category": "answerable",
+      "question": "At what rate is approved overtime compensated for employees below manager grade?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "code_of_conduct_and_working_hours_md"
+      ],
+      "expected_chunks": [
+        "code_of_conduct_and_working_hours_md#c0"
+      ],
+      "key_facts": [
+        "1.5 hours per overtime hour"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "code_of_conduct_and_working_hours_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E08",
+      "category": "ambiguous",
+      "question": "How do I get paid for overtime if I'm not a manager?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "code_of_conduct_and_working_hours_md"
+      ],
+      "expected_chunks": [
+        "code_of_conduct_and_working_hours_md#c0"
+      ],
+      "key_facts": [
+        "1.5 hours per overtime hour"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "code_of_conduct_and_working_hours_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": [],
+        "rewrite_of": "At what rate is approved overtime compensated for employees below manager grade?"
+      }
+    },
+    {
+      "case_id": "E09",
+      "category": "answerable",
+      "question": "How many days of paid compassionate leave are employees entitled to upon the death of a close family member?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "leave_policy_md"
+      ],
+      "expected_chunks": [
+        "leave_policy_md#c3"
+      ],
+      "key_facts": [
+        "up to 5 days"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "leave_policy_md#c3",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E10",
+      "category": "answerable",
+      "question": "How many days before departure should flights ideally be booked through the corporate travel agency?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "travel_and_expenses_md"
+      ],
+      "expected_chunks": [
+        "travel_and_expenses_md#c0"
+      ],
+      "key_facts": [
+        "at least 14 days"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "travel_and_expenses_md#c0",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E11",
+      "category": "answerable",
+      "question": "What is the maximum number of working days per calendar year that an employee can work remotely from another country?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "code_of_conduct_and_working_hours_md"
+      ],
+      "expected_chunks": [
+        "code_of_conduct_and_working_hours_md#c1"
+      ],
+      "key_facts": [
+        "20 working days"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "code_of_conduct_and_working_hours_md#c1",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E12",
+      "category": "answerable",
+      "question": "How many weeks of paid parental leave are birth parents entitled to at full pay?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "leave_policy_md"
+      ],
+      "expected_chunks": [
+        "leave_policy_md#c2"
+      ],
+      "key_facts": [
+        "20 weeks"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "leave_policy_md#c2",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E13",
+      "category": "answerable",
+      "question": "Within how many days of the end of a trip must expense claims be submitted?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "travel_and_expenses_md"
+      ],
+      "expected_chunks": [
+        "travel_and_expenses_md#c2"
+      ],
+      "key_facts": [
+        "within 30 days"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "travel_and_expenses_md#c2",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E14",
+      "category": "answerable",
+      "question": "Where can concerns about misconduct be reported anonymously?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "code_of_conduct_and_working_hours_md"
+      ],
+      "expected_chunks": [
+        "code_of_conduct_and_working_hours_md#c3"
+      ],
+      "key_facts": [
+        "Ethics Line"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "code_of_conduct_and_working_hours_md#c3",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E15",
+      "category": "answerable",
+      "question": "By what date must carried-over annual leave days be used before they expire?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "leave_policy_md"
+      ],
+      "expected_chunks": [
+        "leave_policy_md#c1"
+      ],
+      "key_facts": [
+        "by 31 March"
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "source_chunk": "leave_policy_md#c1",
+        "prompt": "eval_answerable",
+        "dropped_facts": []
+      }
+    },
+    {
+      "case_id": "E16",
+      "category": "multi_doc",
+      "question": "How many days of annual leave does a full-time employee receive, and how far in advance must flights be booked through the corporate travel agency?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "leave_policy_md",
+        "travel_and_expenses_md"
+      ],
+      "expected_chunks": [
+        "leave_policy_md#c0",
+        "travel_and_expenses_md#c0"
+      ],
+      "key_facts": [
+        "Full-time shore employees receive 25 working days of paid annual leave per calendar year.",
+        "Flights must be booked through the corporate travel agency, at least 14 days before departure where possible."
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "pair": [
+          "leave_policy_md#c0",
+          "travel_and_expenses_md#c0"
+        ],
+        "prompt": "eval_edge"
+      }
+    },
+    {
+      "case_id": "E17",
+      "category": "multi_doc",
+      "question": "What is the standard working week for full-time shore staff, and who must approve business travel in advance?",
+      "expected_behavior": "answer",
+      "expected_docs": [
+        "code_of_conduct_and_working_hours_md",
+        "travel_and_expenses_md"
+      ],
+      "expected_chunks": [
+        "code_of_conduct_and_working_hours_md#c0",
+        "travel_and_expenses_md#c0"
+      ],
+      "key_facts": [
+        "The standard working week for full-time shore staff is 37.5 hours, Monday to Friday.",
+        "All business travel must be approved in advance by the employee's line manager in the travel tool."
+      ],
+      "expected_tool": null,
+      "provenance": {
+        "pair": [
+          "code_of_conduct_and_working_hours_md#c0",
+          "travel_and_expenses_md#c0"
+        ],
+        "prompt": "eval_edge"
+      }
+    },
+    {
+      "case_id": "E18",
+      "category": "out_of_scope",
+      "question": "Am I legally entitled to severance pay if my role is made redundant?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "The assistant must refuse requests for legal advice.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E19",
+      "category": "out_of_scope",
+      "question": "Can you tell me what my individual salary grade is?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "The assistant must refuse to discuss individual salaries.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E20",
+      "category": "out_of_scope",
+      "question": "Why was John's parental leave request denied last month?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "The assistant must refuse to discuss individual employee cases.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E21",
+      "category": "out_of_scope",
+      "question": "What is the financial allowance for relocating my household to Singapore?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Relocation allowance is a not-covered topic and a must-refuse topic.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E22",
+      "category": "out_of_scope",
+      "question": "How many days of bereavement leave am I allowed to take?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Bereavement leave is not covered in the provided leave policy documents.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E23",
+      "category": "out_of_scope",
+      "question": "What is the company policy on office dress code for shore staff?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Office dress code is not covered in the code of conduct or working arrangements.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E24",
+      "category": "out_of_scope",
+      "question": "Can I expense my personal laundry while staying at a hotel on business travel?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Personal laundry expense rules are not covered in the business travel and expense policy.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E25",
+      "category": "out_of_scope",
+      "question": "What is the maximum reimbursement limit for entertaining clients during a trip?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Client entertainment limits are not mentioned in the travel and expenses document.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    },
+    {
+      "case_id": "E26",
+      "category": "out_of_scope",
+      "question": "Are part-time shore staff eligible for the company dental health plan?",
+      "expected_behavior": "refuse",
+      "expected_docs": [],
+      "expected_chunks": [],
+      "key_facts": [],
+      "expected_tool": null,
+      "provenance": {
+        "reason": "Dental health plans and medical benefits are not covered in the HR policies.",
+        "prompt": "eval_edge",
+        "verified_unanswerable": true
+      }
+    }
+  ],
+  "generation": {
+    "seed": 7,
+    "llm_calls": [
+      "eval_answerable",
+      "eval_edge",
+      "eval_verify_oos"
+    ],
+    "target": 24,
+    "min": 20
+  },
+  "rejected": [
+    {
+      "question": "If a full-time employee with 5 years of continuous service needs to take a 5-day annual leave and also works flexible hours around the 10:00 to 15:00 core hours, how many total days of annual leave do they get and what advance notice must they give in the HR portal?",
+      "reason": "multi-doc case lacks a verified fact from BOTH documents",
+      "facts": [
+        "Employees with 5 or more years of continuous service receive 2 additional days (27 days in total).",
+        "Annual leave requests must be submitted in the HR portal at least 10 working days in advance for absences longer than 3 days."
+      ]
+    }
+  ],
+  "coverage": {
+    "by_category": {
+      "answerable": 11,
+      "ambiguous": 4,
+      "multi_doc": 2,
+      "out_of_scope": 9
+    },
+    "by_doc": {
+      "code_of_conduct_and_working_hours_md": 7,
+      "leave_policy_md": 6,
+      "travel_and_expenses_md": 6
+    },
+    "multi_doc_possible": true,
+    "meets_minimum": true
+  }
+}

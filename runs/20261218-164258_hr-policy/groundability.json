@@ -1,0 +1,274 @@
+{
+  "topics": [
+    {
+      "topic_id": "T1",
+      "topic": "annual leave",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "leave_policy_md#c0",
+          "doc_id": "leave_policy_md",
+          "score": 12.123,
+          "snippet": "# Harbourline Shipping — Leave Policy (Shore Staff)\n\nPolicy owner: People & Culture. Version 4.2, effective 1 January 2026. Applies to all permanent shore-based employees. Seafarers are covered by their collective agreements, not by this policy.\n\n## 1. Annual leave\n\nFull-time shore employees receive"
+        },
+        {
+          "chunk_id": "leave_policy_md#c1",
+          "doc_id": "leave_policy_md",
+          "score": 2.691,
+          "snippet": "Up to 5 unused days may be carried over into the next calendar year. Carried-over days must be used by 31 March, after which they expire. Leave cannot be exchanged for payment except on termination of employment.\n\n## 2. Public holidays\n\nEmployees receive the public holidays of the country of their c"
+        },
+        {
+          "chunk_id": "leave_policy_md#c3",
+          "doc_id": "leave_policy_md",
+          "score": 3.629,
+          "snippet": "## 5. Compassionate and special leave\n\nEmployees may take up to 5 days of paid compassionate leave on the death of a close family member, and 2 days for other relatives. One day of paid leave per year is available for moving house. Jury service is paid for its full duration."
+        }
+      ],
+      "rationale": "The passages provide clear details on annual leave entitlement, carryover policies, and usage restrictions.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T2",
+      "topic": "sick leave",
+      "status": "partial",
+      "evidence": [
+        {
+          "chunk_id": "leave_policy_md#c2",
+          "doc_id": "leave_policy_md",
+          "score": 6.446,
+          "snippet": "Employees receive full pay for up to 20 working days of sick leave in any rolling 12-month period, and 50% pay for a further 20 working days. Long-term absence beyond this is handled by the occupational health process.\n\n## 4. Parental leave\n\nBirth parents are entitled to 20 weeks of paid parental le"
+        },
+        {
+          "chunk_id": "leave_policy_md#c3",
+          "doc_id": "leave_policy_md",
+          "score": 6.266,
+          "snippet": "## 5. Compassionate and special leave\n\nEmployees may take up to 5 days of paid compassionate leave on the death of a close family member, and 2 days for other relatives. One day of paid leave per year is available for moving house. Jury service is paid for its full duration."
+        },
+        {
+          "chunk_id": "leave_policy_md#c1",
+          "doc_id": "leave_policy_md",
+          "score": 5.705,
+          "snippet": "Up to 5 unused days may be carried over into the next calendar year. Carried-over days must be used by 31 March, after which they expire. Leave cannot be exchanged for payment except on termination of employment.\n\n## 2. Public holidays\n\nEmployees receive the public holidays of the country of their c"
+        }
+      ],
+      "rationale": "The passages cover sick leave eligibility and duration but miss reporting procedures.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T3",
+      "topic": "parental leave",
+      "status": "partial",
+      "evidence": [
+        {
+          "chunk_id": "leave_policy_md#c2",
+          "doc_id": "leave_policy_md",
+          "score": 10.056,
+          "snippet": "Employees receive full pay for up to 20 working days of sick leave in any rolling 12-month period, and 50% pay for a further 20 working days. Long-term absence beyond this is handled by the occupational health process.\n\n## 4. Parental leave\n\nBirth parents are entitled to 20 weeks of paid parental le"
+        },
+        {
+          "chunk_id": "leave_policy_md#c3",
+          "doc_id": "leave_policy_md",
+          "score": 6.266,
+          "snippet": "## 5. Compassionate and special leave\n\nEmployees may take up to 5 days of paid compassionate leave on the death of a close family member, and 2 days for other relatives. One day of paid leave per year is available for moving house. Jury service is paid for its full duration."
+        },
+        {
+          "chunk_id": "leave_policy_md#c0",
+          "doc_id": "leave_policy_md",
+          "score": 3.477,
+          "snippet": "# Harbourline Shipping — Leave Policy (Shore Staff)\n\nPolicy owner: People & Culture. Version 4.2, effective 1 January 2026. Applies to all permanent shore-based employees. Seafarers are covered by their collective agreements, not by this policy.\n\n## 1. Annual leave\n\nFull-time shore employees receive"
+        }
+      ],
+      "rationale": "The passages detail parental leave rights and duration for birth and second parents, but lack eligibility criteria.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T4",
+      "topic": "business travel",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "travel_and_expenses_md#c0",
+          "doc_id": "travel_and_expenses_md",
+          "score": 12.088,
+          "snippet": "# Harbourline Shipping — Business Travel & Expense Policy\n\nVersion 3.1, effective 1 March 2026. Owner: Finance. Applies to all shore-based staff travelling on company business.\n\n## 1. Approval\n\nAll business travel must be approved in advance by the employee's line manager in the travel tool. Travel "
+        },
+        {
+          "chunk_id": "travel_and_expenses_md#c1",
+          "doc_id": "travel_and_expenses_md",
+          "score": 5.899,
+          "snippet": "Rail travel is preferred for journeys under 4 hours. Standard class is the default.\n\n## 3. Accommodation\n\nHotels should be booked through the travel agency. The nightly cap is 180 EUR in standard cities and 260 EUR in high-cost cities (London, Singapore, Oslo, New York, Tokyo). Stays above the cap r"
+        },
+        {
+          "chunk_id": "travel_and_expenses_md#c2",
+          "doc_id": "travel_and_expenses_md",
+          "score": 7.446,
+          "snippet": "## 5. Mileage and local transport\n\nUse of a private car for business is reimbursed at 0.30 EUR per kilometre. Taxis are reimbursed when public transport is impractical, or between 22:00 and 06:00.\n\n## 6. Submitting expense claims\n\nExpense claims must be submitted in the expense system within 30 days"
+        }
+      ],
+      "rationale": "The passages fully describe travel approval processes, booking instructions, accommodation caps, and eligible transport.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T5",
+      "topic": "expense claims",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "travel_and_expenses_md#c2",
+          "doc_id": "travel_and_expenses_md",
+          "score": 10.67,
+          "snippet": "## 5. Mileage and local transport\n\nUse of a private car for business is reimbursed at 0.30 EUR per kilometre. Taxis are reimbursed when public transport is impractical, or between 22:00 and 06:00.\n\n## 6. Submitting expense claims\n\nExpense claims must be submitted in the expense system within 30 days"
+        },
+        {
+          "chunk_id": "travel_and_expenses_md#c1",
+          "doc_id": "travel_and_expenses_md",
+          "score": 2.938,
+          "snippet": "Rail travel is preferred for journeys under 4 hours. Standard class is the default.\n\n## 3. Accommodation\n\nHotels should be booked through the travel agency. The nightly cap is 180 EUR in standard cities and 260 EUR in high-cost cities (London, Singapore, Oslo, New York, Tokyo). Stays above the cap r"
+        },
+        {
+          "chunk_id": "travel_and_expenses_md#c0",
+          "doc_id": "travel_and_expenses_md",
+          "score": 2.816,
+          "snippet": "# Harbourline Shipping — Business Travel & Expense Policy\n\nVersion 3.1, effective 1 March 2026. Owner: Finance. Applies to all shore-based staff travelling on company business.\n\n## 1. Approval\n\nAll business travel must be approved in advance by the employee's line manager in the travel tool. Travel "
+        }
+      ],
+      "rationale": "The passages cover expense claim submission steps, limits, deadlines, and reimbursement procedures.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T6",
+      "topic": "working hours",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "code_of_conduct_and_working_hours_md#c0",
+          "doc_id": "code_of_conduct_and_working_hours_md",
+          "score": 14.985,
+          "snippet": "# Harbourline Shipping — Code of Conduct and Working Arrangements\n\nVersion 2.0, effective 1 January 2026.\n\n## Part A — Working hours\n\nThe standard working week for full-time shore staff is 37.5 hours, Monday to Friday. Core hours are 10:00 to 15:00; outside core hours employees may arrange their sta"
+        },
+        {
+          "chunk_id": "leave_policy_md#c0",
+          "doc_id": "leave_policy_md",
+          "score": 4.296,
+          "snippet": "# Harbourline Shipping — Leave Policy (Shore Staff)\n\nPolicy owner: People & Culture. Version 4.2, effective 1 January 2026. Applies to all permanent shore-based employees. Seafarers are covered by their collective agreements, not by this policy.\n\n## 1. Annual leave\n\nFull-time shore employees receive"
+        },
+        {
+          "chunk_id": "leave_policy_md#c2",
+          "doc_id": "leave_policy_md",
+          "score": 3.999,
+          "snippet": "Employees receive full pay for up to 20 working days of sick leave in any rolling 12-month period, and 50% pay for a further 20 working days. Long-term absence beyond this is handled by the occupational health process.\n\n## 4. Parental leave\n\nBirth parents are entitled to 20 weeks of paid parental le"
+        }
+      ],
+      "rationale": "The passages state the standard working week, core hours, and overtime rules.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T7",
+      "topic": "remote work",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "code_of_conduct_and_working_hours_md#c1",
+          "doc_id": "code_of_conduct_and_working_hours_md",
+          "score": 11.729,
+          "snippet": "## Part B — Remote work\n\nEmployees in eligible roles may work remotely up to 2 days per week after completing their 3-month probation period. Remote work must be agreed with the line manager and recorded in the HR portal. Working remotely from another country requires prior approval from People & Cu"
+        },
+        {
+          "chunk_id": "code_of_conduct_and_working_hours_md#c0",
+          "doc_id": "code_of_conduct_and_working_hours_md",
+          "score": 5.486,
+          "snippet": "# Harbourline Shipping — Code of Conduct and Working Arrangements\n\nVersion 2.0, effective 1 January 2026.\n\n## Part A — Working hours\n\nThe standard working week for full-time shore staff is 37.5 hours, Monday to Friday. Core hours are 10:00 to 15:00; outside core hours employees may arrange their sta"
+        },
+        {
+          "chunk_id": "leave_policy_md#c1",
+          "doc_id": "leave_policy_md",
+          "score": 2.367,
+          "snippet": "Up to 5 unused days may be carried over into the next calendar year. Carried-over days must be used by 31 March, after which they expire. Leave cannot be exchanged for payment except on termination of employment.\n\n## 2. Public holidays\n\nEmployees receive the public holidays of the country of their c"
+        }
+      ],
+      "rationale": "The passages provide complete guidelines on remote work eligibility, frequency limits, and allowances.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T8",
+      "topic": "conduct rules gifts",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "code_of_conduct_and_working_hours_md#c2",
+          "doc_id": "code_of_conduct_and_working_hours_md",
+          "score": 6.363,
+          "snippet": "## Part C — Gifts and hospitality\n\nEmployees may accept gifts or hospitality from business partners only if the value is below 75 EUR and the gift is not cash or a cash equivalent. Gifts with a value of 75 EUR or more must be declared in the gifts register within 5 working days and may only be accep"
+        },
+        {
+          "chunk_id": "code_of_conduct_and_working_hours_md#c0",
+          "doc_id": "code_of_conduct_and_working_hours_md",
+          "score": 4.073,
+          "snippet": "# Harbourline Shipping — Code of Conduct and Working Arrangements\n\nVersion 2.0, effective 1 January 2026.\n\n## Part A — Working hours\n\nThe standard working week for full-time shore staff is 37.5 hours, Monday to Friday. Core hours are 10:00 to 15:00; outside core hours employees may arrange their sta"
+        },
+        {
+          "chunk_id": "code_of_conduct_and_working_hours_md#c1",
+          "doc_id": "code_of_conduct_and_working_hours_md",
+          "score": 3.356,
+          "snippet": "## Part B — Remote work\n\nEmployees in eligible roles may work remotely up to 2 days per week after completing their 3-month probation period. Remote work must be agreed with the line manager and recorded in the HR portal. Working remotely from another country requires prior approval from People & Cu"
+        }
+      ],
+      "rationale": "The passages clarify policies on accepting gifts and hospitality, value thresholds, and declaration requirements.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T9",
+      "topic": "conflicts of interest",
+      "status": "supported",
+      "evidence": [
+        {
+          "chunk_id": "code_of_conduct_and_working_hours_md#c3",
+          "doc_id": "code_of_conduct_and_working_hours_md",
+          "score": 8.859,
+          "snippet": "## Part D — Conflicts of interest\n\nEmployees must declare any personal, financial or family interest in a supplier, customer or competitor to their manager and to Compliance, using the conflict-of-interest form, as soon as they become aware of it. Employees must not take part in purchasing decisions"
+        },
+        {
+          "chunk_id": "code_of_conduct_and_working_hours_md#c2",
+          "doc_id": "code_of_conduct_and_working_hours_md",
+          "score": 7.172,
+          "snippet": "## Part C — Gifts and hospitality\n\nEmployees may accept gifts or hospitality from business partners only if the value is below 75 EUR and the gift is not cash or a cash equivalent. Gifts with a value of 75 EUR or more must be declared in the gifts register within 5 working days and may only be accep"
+        }
+      ],
+      "rationale": "The passages explain how to identify and report conflicts of interest using the appropriate form.",
+      "method": "retrieval + llm"
+    },
+    {
+      "topic_id": "T10",
+      "topic": "relocation allowance",
+      "status": "unsupported",
+      "evidence": [
+        {
+          "chunk_id": "code_of_conduct_and_working_hours_md#c1",
+          "doc_id": "code_of_conduct_and_working_hours_md",
+          "score": 4.674,
+          "snippet": "## Part B — Remote work\n\nEmployees in eligible roles may work remotely up to 2 days per week after completing their 3-month probation period. Remote work must be agreed with the line manager and recorded in the HR portal. Working remotely from another country requires prior approval from People & Cu"
+        },
+        {
+          "chunk_id": "travel_and_expenses_md#c1",
+          "doc_id": "travel_and_expenses_md",
+          "score": 4.227,
+          "snippet": "Rail travel is preferred for journeys under 4 hours. Standard class is the default.\n\n## 3. Accommodation\n\nHotels should be booked through the travel agency. The nightly cap is 180 EUR in standard cities and 260 EUR in high-cost cities (London, Singapore, Oslo, New York, Tokyo). Stays above the cap r"
+        },
+        {
+          "chunk_id": "leave_policy_md#c1",
+          "doc_id": "leave_policy_md",
+          "score": 1.184,
+          "snippet": "Up to 5 unused days may be carried over into the next calendar year. Carried-over days must be used by 31 March, after which they expire. Leave cannot be exchanged for payment except on termination of employment.\n\n## 2. Public holidays\n\nEmployees receive the public holidays of the country of their c"
+        }
+      ],
+      "rationale": "The provided passages contain no information regarding relocation allowances.",
+      "method": "retrieval + llm"
+    }
+  ],
+  "supported_ratio": 0.9,
+  "verdict": "proceed_narrowed",
+  "scope_adjustments": [
+    "T10 'relocation allowance' moved to must_refuse (R4): documents do not support it"
+  ],
+  "unsupported_requests": []
+}

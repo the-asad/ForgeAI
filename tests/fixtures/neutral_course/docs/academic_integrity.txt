@@ -1,0 +1,9 @@
+CS201 Academic Integrity Rules
+
+Collaboration: Students may discuss ideas with classmates, but all submitted code must be written individually. Sharing code files, even partially, is not permitted.
+
+Generated code: Code produced by automated assistants must be declared in the submission notes. Undeclared generated code is treated as plagiarism.
+
+Similarity checks: Every assignment is checked with a code-similarity tool. Matches above 40 percent are reviewed by the instructor.
+
+Penalties: A first offence results in zero marks for the assignment. A second offence is referred to the university conduct panel, which may fail the student for the course.

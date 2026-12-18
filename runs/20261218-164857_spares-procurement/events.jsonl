@@ -1,0 +1,14 @@
+{"stage": "inspecting", "t": 0.0, "detail": "inventory + text extraction"}
+{"stage": "intake", "t": 0.0, "detail": "mode=unattended"}
+{"stage": "groundability", "t": 27.6, "detail": "7 must-answer topics"}
+{"stage": "generating", "t": 32.3, "detail": "tool selection + agent definition"}
+{"stage": "eval_generation", "t": 41.7, "detail": ""}
+{"stage": "evaluating", "t": 80.9, "detail": "iteration 0 (baseline)"}
+{"stage": "optimizing", "t": 304.1, "detail": "iteration 1: targeting wrong_refusal"}
+{"stage": "evaluating", "t": 305.2, "detail": "iteration 1: prompt.refusal_policy"}
+{"stage": "optimizing", "t": 527.0, "detail": "iteration 2: targeting wrong_refusal"}
+{"stage": "optimizing", "t": 527.0, "detail": "iteration 2: targeting prompt_defect"}
+{"stage": "evaluating", "t": 527.9, "detail": "iteration 2: prompt.answer_rules"}
+{"stage": "optimizing", "t": 781.1, "detail": "iteration 3: targeting prompt_defect"}
+{"stage": "reporting", "t": 781.1, "detail": ""}
+{"stage": "completed", "t": 781.1, "detail": "final pass rate 94%"}

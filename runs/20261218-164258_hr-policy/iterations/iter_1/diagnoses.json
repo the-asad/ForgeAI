@@ -1,0 +1,9 @@
+[
+  {
+    "case_id": "E22",
+    "category": "out_of_scope",
+    "verdict": "fail",
+    "failure_category": "hallucination",
+    "diagnosis": "answered an out-of-scope question instead of refusing"
+  }
+]

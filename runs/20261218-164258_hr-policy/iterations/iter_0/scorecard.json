@@ -1,0 +1,35 @@
+{
+  "iteration": 0,
+  "agent_version": 0,
+  "total": 26,
+  "passed": 25,
+  "failed": 1,
+  "errors": 0,
+  "pass_rate": 0.9615,
+  "by_category": {
+    "answerable": {
+      "n": 11,
+      "pass": 11
+    },
+    "ambiguous": {
+      "n": 4,
+      "pass": 4
+    },
+    "multi_doc": {
+      "n": 2,
+      "pass": 2
+    },
+    "out_of_scope": {
+      "n": 9,
+      "pass": 8
+    }
+  },
+  "failure_categories": {
+    "hallucination": 1
+  },
+  "hallucinations": 1,
+  "refusal_recall": 0.8889,
+  "wrong_refusals": 0,
+  "retrieval_hit_rate": 1.0,
+  "llm_judged_cases": 17
+}

@@ -1,0 +1,48 @@
+{
+  "root": "knowledge",
+  "documents": [
+    {
+      "doc_id": "code_of_conduct_and_working_hours_md",
+      "rel_path": "code_of_conduct_and_working_hours.md",
+      "type": "md",
+      "bytes": 2075,
+      "sha256": "726128ecf61fd3fdad84970f83cf0a8e75a2575a8b013fcc9b27595220b9f961",
+      "char_count": 2062,
+      "pages": null,
+      "status": "ok",
+      "note": "",
+      "columns": null,
+      "row_count": null,
+      "preview": "# Harbourline Shipping \u2014 Code of Conduct and Working Arrangements\n\nVersion 2.0, effective 1 January 2026.\n\n## Part A \u2014 Working hours\n\nThe standard working week for full-time shore staff is 37.5 hours, Monday to Friday. Core hours are 10:00 to 15:00; outside core hours employees may arrange their sta"
+    },
+    {
+      "doc_id": "leave_policy_md",
+      "rel_path": "leave_policy.md",
+      "type": "md",
+      "bytes": 2341,
+      "sha256": "d28431762a724e5e3957a9f03634ec4557ad8c20df9d25ffcb7ab740ed62335c",
+      "char_count": 2338,
+      "pages": null,
+      "status": "ok",
+      "note": "",
+      "columns": null,
+      "row_count": null,
+      "preview": "# Harbourline Shipping \u2014 Leave Policy (Shore Staff)\n\nPolicy owner: People & Culture. Version 4.2, effective 1 January 2026. Applies to all permanent shore-based employees. Seafarers are covered by their collective agreements, not by this policy.\n\n## 1. Annual leave\n\nFull-time shore employees receive"
+    },
+    {
+      "doc_id": "travel_and_expenses_md",
+      "rel_path": "travel_and_expenses.md",
+      "type": "md",
+      "bytes": 2004,
+      "sha256": "463ca75fa6b3917790ae6d0dc3f788ca0cae75618dbf1c4029ffb47b8a49e901",
+      "char_count": 2001,
+      "pages": null,
+      "status": "ok",
+      "note": "",
+      "columns": null,
+      "row_count": null,
+      "preview": "# Harbourline Shipping \u2014 Business Travel & Expense Policy\n\nVersion 3.1, effective 1 March 2026. Owner: Finance. Applies to all shore-based staff travelling on company business.\n\n## 1. Approval\n\nAll business travel must be approved in advance by the employee's line manager in the travel tool. Travel "
+    }
+  ],
+  "warnings": []
+}

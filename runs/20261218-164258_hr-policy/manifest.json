@@ -1,0 +1,150 @@
+{
+  "run_id": "20261218-164258_hr-policy",
+  "status": "completed",
+  "stages": [
+    {
+      "stage": "inspecting",
+      "t": 0.0,
+      "detail": "inventory + text extraction"
+    },
+    {
+      "stage": "intake",
+      "t": 0.0,
+      "detail": "mode=unattended"
+    },
+    {
+      "stage": "groundability",
+      "t": 17.1,
+      "detail": "10 must-answer topics"
+    },
+    {
+      "stage": "generating",
+      "t": 21.3,
+      "detail": "tool selection + agent definition"
+    },
+    {
+      "stage": "eval_generation",
+      "t": 24.8,
+      "detail": ""
+    },
+    {
+      "stage": "evaluating",
+      "t": 49.8,
+      "detail": "iteration 0 (baseline)"
+    },
+    {
+      "stage": "optimizing",
+      "t": 197.5,
+      "detail": "iteration 1: targeting hallucination"
+    },
+    {
+      "stage": "evaluating",
+      "t": 198.7,
+      "detail": "iteration 1: prompt.grounding_rules"
+    },
+    {
+      "stage": "optimizing",
+      "t": 358.3,
+      "detail": "iteration 2: targeting hallucination"
+    },
+    {
+      "stage": "reporting",
+      "t": 358.3,
+      "detail": ""
+    },
+    {
+      "stage": "completed",
+      "t": 358.4,
+      "detail": "final pass rate 96%"
+    }
+  ],
+  "started": "2026-12-18T16:42:58",
+  "brief_sha256": "f8a62feb2b6793d37e2da17a61d2a541364dcfbec8f360267be04b354113017a",
+  "source_docs": "demos/hr_policy/docs",
+  "intake_mode": "unattended",
+  "settings": {
+    "llm": {
+      "provider": "gemini",
+      "fallback": "groq",
+      "providers": {
+        "gemini": {
+          "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+          "model": "gemini-3.5-flash-lite",
+          "min_interval_s": 4.5,
+          "extra_body": {}
+        },
+        "groq": {
+          "base_url": "https://api.groq.com/openai/v1",
+          "model": "openai/gpt-oss-20b",
+          "min_interval_s": 2.0,
+          "extra_body": {
+            "reasoning_effort": "low"
+          }
+        }
+      },
+      "cache_dir": ".cache/llm",
+      "temperature": 0.0,
+      "max_tokens": 2048,
+      "timeout_s": 90.0,
+      "max_retries": 2
+    },
+    "judge": {
+      "provider": "groq",
+      "model": null,
+      "temperature": 0.0
+    },
+    "retrieval": {
+      "chunk_size": 800,
+      "chunk_overlap": 120,
+      "top_k": 4,
+      "hybrid_alpha": 0.5,
+      "min_score": 0.0
+    },
+    "intake": {
+      "max_clarifying_questions": 5
+    },
+    "groundability": {
+      "evidence_top_k": 4,
+      "halt_if_supported_ratio_below": 0.25
+    },
+    "evals": {
+      "min_cases": 20,
+      "target_cases": 24
+    },
+    "optimizer": {
+      "max_iterations": 3
+    },
+    "runs_dir": "runs",
+    "secrets_present": {
+      "GEMINI_API_KEY": true,
+      "GROQ_API_KEY": true,
+      "OPENAI_API_KEY": false
+    }
+  },
+  "llm_backend": {
+    "gemini": "gemini-3.5-flash-lite",
+    "groq": "openai/gpt-oss-20b"
+  },
+  "eval_suite_sha256": "19826d801656d80783a8f692aa550cf8ccadc63d5616e36f5c1f8f5156514f84",
+  "eval_cases": 26,
+  "stop_reason": "no applicable targeted action left for the remaining failure categories",
+  "final_agent_version": 0,
+  "baseline_pass_rate": 0.9615,
+  "final_pass_rate": 0.9615,
+  "llm_usage": {
+    "calls": 65,
+    "cache_hits": 1,
+    "fallbacks": 1,
+    "prompt_tokens": 89086,
+    "completion_tokens": 10120,
+    "errors": 0,
+    "by_provider": {
+      "groq": 8,
+      "gemini": 57
+    }
+  },
+  "elapsed_s": 358.4,
+  "artifact_corrections": [
+    "document_inventory.json: absolute local 'root' path replaced by the run-relative 'knowledge' (path label only; no result changed)"
+  ]
+}

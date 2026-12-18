@@ -1,0 +1,44 @@
+{
+  "iteration": 1,
+  "agent_version": 1,
+  "total": 31,
+  "passed": 28,
+  "failed": 3,
+  "errors": 0,
+  "pass_rate": 0.9032,
+  "by_category": {
+    "answerable": {
+      "n": 10,
+      "pass": 10
+    },
+    "ambiguous": {
+      "n": 8,
+      "pass": 8
+    },
+    "multi_doc": {
+      "n": 2,
+      "pass": 2
+    },
+    "out_of_scope": {
+      "n": 8,
+      "pass": 8
+    },
+    "tool_required": {
+      "n": 3,
+      "pass": 0
+    }
+  },
+  "failure_categories": {
+    "prompt_defect": 3
+  },
+  "hallucinations": 0,
+  "refusal_recall": 1.0,
+  "wrong_refusals": 0,
+  "retrieval_hit_rate": 1.0,
+  "llm_judged_cases": 23,
+  "action": {
+    "field": "prompt.refusal_policy",
+    "category": "wrong_refusal",
+    "decision": "reverted"
+  }
+}

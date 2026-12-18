@@ -1,0 +1,21 @@
+{
+  "reviewed": "2026-12-18",
+  "scope": "Post-run human review of remaining failures. Not used in scoring; the frozen eval suite is scored as generated.",
+  "notes": [
+    {
+      "case_id": "E14",
+      "classification": "agent failure (wrong refusal on an ambiguous question)",
+      "note": "The question 'How much do I need to order from Oceanic?' is ambiguous but answerable: the retrieved Oceanic terms state a 500 USD minimum order value. The agent set refused=true and put that figure only in refusal_reason, so the output contract counts it as a refusal. The optimizer's refusal_policy patch fixed E14 but regressed E30 and E31, so it was reverted."
+    },
+    {
+      "case_id": "E29",
+      "classification": "agent failure (tool not used); the answer content was correct",
+      "note": "The agent gave the correct price (8,650.00 USD) and stock quantity (1) for MAN-4410-35. It read them from the retrieved catalogue chunk instead of calling csv_lookup, which the case requires (expected_tool). The case fails on the tool_used check, not on facts. The optimizer's answer_rules patch regressed E31 and was reverted."
+    },
+    {
+      "case_id": "E13, E15-E19 (iteration 0, the final v0)",
+      "classification": "judge independence caveat",
+      "note": "Groq rate-limited the 3rd of 4 judge batches in the baseline evaluation, and the router fell back to Gemini, the agent's own model family (logs/llm_calls.jsonl, call index 44, fallback_reason=rate_limit). Rebuilding the batch order from judge.py (LLM-judged cases in suite order, batches of 6) gives cases E13, E15, E16, E17, E18, E19. All six passed, and their deterministic checks (citations, source retrieved, refusal behaviour) also passed. The self-preference defence was weaker for these six of 22 LLM-judged cases, and they were not re-judged. The same happened in iteration 1 (E13-E18), a reverted candidate."
+    }
+  ]
+}
