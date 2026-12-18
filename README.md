@@ -42,7 +42,7 @@ flowchart TD
     F --> CHAT[forgeai chat / POST /agents/id/chat]
 
     subgraph LLM layer
-      L1[LLM.json&#40;schema&#41;<br/>JSON mode + Pydantic + retry] --> P1[Gemini primary]
+      L1["LLM.json(schema)<br/>JSON mode + Pydantic + retry"] --> P1[Gemini primary]
       L1 -.provider failure only.-> P2[Groq fallback]
     end
 ```
