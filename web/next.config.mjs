@@ -1,2 +1,3 @@
 /** @type {import('next').NextConfig} */
-export default { reactStrictMode: true };
+// NEXT_DIST_DIR lets a production build run without touching a running dev server's .next folder.
+export default { reactStrictMode: true, distDir: process.env.NEXT_DIST_DIR || ".next" };

@@ -1,4 +1,235 @@
 @import "tailwindcss";
 
-:root { color-scheme: light; }
-body { @apply bg-slate-50 text-slate-900 antialiased; }
+/* ------------------------------------------------------------------ design tokens (light, editorial)
+   Every colour utility reads a CSS variable, so a dark "ink" chapter can redefine them locally. */
+@theme {
+  --color-bg: #f5f5ef;
+  --color-paper: #fbfbf7;
+  --color-surface: #ffffff;
+  --color-tint: rgb(17 23 19 / 0.04);
+  --color-sunken: #eeeee6;
+  --color-line: rgb(17 23 19 / 0.09);
+  --color-line-strong: rgb(17 23 19 / 0.17);
+  --color-fg: #111713;
+  --color-muted: #464e48;
+  --color-faint: #687069;
+  --color-accent: #4a55e0;
+  --color-accent-strong: #3b45cf;
+  --color-accent-soft: rgb(74 85 224 / 0.1);
+  --color-ok: #1d7a4b;
+  --color-warn: #996100;
+  --color-bad: #b3263e;
+  --color-info: #1d6aa5;
+
+  --font-sans: "Inter", ui-sans-serif, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+
+  --animate-rise: rise 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-slide-in: slide-in 0.3s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* dark chapters: showcase, chat, footer */
+.ink {
+  --color-bg: #0f1411;
+  --color-paper: #141a16;
+  --color-surface: rgb(255 255 255 / 0.05);
+  --color-tint: rgb(255 255 255 / 0.05);
+  --color-sunken: rgb(0 0 0 / 0.28);
+  --color-line: rgb(255 255 255 / 0.1);
+  --color-line-strong: rgb(255 255 255 / 0.18);
+  --color-fg: #eef0ea;
+  --color-muted: #b3bab4;
+  --color-faint: #8d958e;
+  --color-accent: #a3abff;
+  --color-accent-strong: #5b66ef;
+  --color-accent-soft: rgb(163 171 255 / 0.15);
+  --color-ok: #6ad9a1;
+  --color-warn: #f1bd5e;
+  --color-bad: #f4919f;
+  --color-info: #79c7f0;
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  --glass-bg: rgb(255 255 255 / 0.06);
+  --glass-border: rgb(255 255 255 / 0.12);
+  --glass-shadow: 0 20px 50px -24px rgb(0 0 0 / 0.7);
+  --ring-track: rgb(255 255 255 / 0.12);
+}
+
+:root {
+  color-scheme: light;
+  --glass-bg: rgb(255 255 255 / 0.68);
+  --glass-border: rgb(17 23 19 / 0.08);
+  --glass-shadow: 0 1px 0 rgb(255 255 255 / 0.8) inset, 0 18px 40px -22px rgb(17 23 19 / 0.25);
+  --ring-track: rgb(17 23 19 / 0.08);
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes slide-in { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes float-y { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+
+html { scroll-behavior: smooth; scroll-padding-top: 6.5rem; overflow-x: clip; }
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: rgb(74 85 224 / 0.2); }
+
+/* ------------------------------------------------------------------ chapters (full-width section backgrounds) */
+.band { position: relative; }
+.band-ivory { background: #f5f5ef; }
+.band-paper { background: #fafaf6; }
+.band-cool { background: linear-gradient(180deg, #eef1f8 0%, #f1f2f9 100%); }
+.band-lilac { background: linear-gradient(180deg, #f1effa 0%, #f4f2fb 100%); }
+.band-neutral { background: #f0f0ea; }
+/* faint grid texture, masked so it fades out */
+.texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(rgb(17 23 19 / 0.035) 1px, transparent 1px), linear-gradient(90deg, rgb(17 23 19 / 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
+}
+.ink.texture::before {
+  background-image: linear-gradient(rgb(255 255 255 / 0.04) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.04) 1px, transparent 1px);
+}
+.orb { position: absolute; border-radius: 9999px; filter: blur(70px); pointer-events: none; }
+
+/* ------------------------------------------------------------------ surfaces */
+@utility glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: var(--glass-shadow);
+}
+@utility glass-strong {
+  background: rgb(251 251 247 / 0.92);
+  border: 1px solid rgb(17 23 19 / 0.1);
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  box-shadow: 0 30px 80px -30px rgb(17 23 19 / 0.35);
+}
+@utility card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  box-shadow: 0 1px 2px rgb(17 23 19 / 0.04), 0 12px 28px -20px rgb(17 23 19 / 0.18);
+}
+@utility lift {
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+  &:hover { transform: translateY(-3px); border-color: var(--color-line-strong); }
+}
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-faint);
+}
+@utility display {
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+/* focus */
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+
+/* ------------------------------------------------------------------ scroll reveal (once) */
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.reveal.is-in { opacity: 1; transform: none; }
+
+/* sticky explainer cards */
+.step-card { transition: opacity 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease; opacity: 0.45; transform: scale(0.985); }
+.step-card.is-active { opacity: 1; transform: none; border-color: rgb(74 85 224 / 0.35); box-shadow: 0 24px 50px -30px rgb(74 85 224 / 0.45); }
+
+/* tooltips (CSS only, keyboard-accessible via focus-within) */
+.tip { position: relative; display: inline-flex; }
+.tip [role="tooltip"] {
+  pointer-events: none; position: absolute; z-index: 60; left: 50%; bottom: calc(100% + 8px);
+  width: max-content; max-width: 16rem; transform: translate(-50%, 4px); opacity: 0;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+.tip:hover [role="tooltip"], .tip:focus-within [role="tooltip"] { opacity: 1; transform: translate(-50%, 0); }
+.tip[data-place="below-end"] [role="tooltip"] { left: auto; right: 0; bottom: auto; top: calc(100% + 8px); transform: translateY(-4px); }
+.tip[data-place="below-end"]:hover [role="tooltip"], .tip[data-place="below-end"]:focus-within [role="tooltip"] { transform: none; }
+
+.spinner { animation: spin 0.9s linear infinite; }
+.float-slow { animation: float-y 7s ease-in-out infinite; }
+
+* { scrollbar-width: thin; scrollbar-color: rgb(17 23 19 / 0.2) transparent; }
+.ink * { scrollbar-color: rgb(255 255 255 / 0.2) transparent; }
+
+/* JSON viewer (light drawer) */
+.json-key { color: #3b45cf; }
+.json-str { color: #1d7a4b; }
+.json-num { color: #9a5b00; }
+.json-bool { color: #b3263e; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .step-card { opacity: 1; transform: none; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
+
+/* chat chapter: warm cream-to-peach, light, burnt-orange accent */
+.warm {
+  --color-accent: #c2551b;
+  --color-accent-strong: #a8461a;
+  --color-accent-soft: rgb(194 85 27 / 0.1);
+  --color-line: rgb(120 72 40 / 0.1);
+  --color-line-strong: rgb(120 72 40 / 0.18);
+  --color-tint: rgb(194 110 60 / 0.07);
+  --color-muted: #5a4f47;
+  --color-faint: #8a7b70;
+  background:
+    radial-gradient(900px 520px at 50% -8%, rgb(247 208 178 / 0.75), transparent 70%),
+    radial-gradient(760px 520px at 100% 100%, rgb(248 196 156 / 0.7), transparent 70%),
+    radial-gradient(600px 420px at 0% 70%, rgb(252 232 214 / 0.8), transparent 70%),
+    linear-gradient(180deg, #f6efe8 0%, #f3ede6 100%);
+  color: var(--color-fg);
+}
+.warm .warm-card {
+  background: rgb(255 255 255 / 0.86);
+  border: 1px solid rgb(255 255 255 / 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 1px 2px rgb(120 72 40 / 0.06), 0 22px 50px -26px rgb(150 90 50 / 0.35);
+}
+.warm .warm-tile {
+  background: rgb(255 255 255 / 0.62);
+  border: 1px solid rgb(120 72 40 / 0.1);
+  transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.warm .warm-tile:hover { transform: translateY(-2px); background: rgb(255 255 255 / 0.92); border-color: rgb(194 85 27 / 0.25); box-shadow: 0 16px 34px -24px rgb(150 90 50 / 0.5); }
+
+/* light replacements for the former dark chapters / panels */
+.sky {
+  background:
+    radial-gradient(900px 520px at 12% 0%, rgb(196 203 255 / 0.55), transparent 70%),
+    radial-gradient(820px 520px at 100% 100%, rgb(221 208 255 / 0.5), transparent 70%),
+    linear-gradient(180deg, #eef0fb 0%, #f3f2fb 100%);
+  color: var(--color-fg);
+}
+.accent-panel {
+  background: linear-gradient(135deg, #eef0ff 0%, #e8eafd 55%, #f2edfb 100%);
+  border: 1px solid rgb(74 85 224 / 0.14);
+  box-shadow: 0 22px 46px -32px rgb(74 85 224 / 0.5);
+  color: var(--color-fg);
+}
+.footer-light {
+  background: linear-gradient(180deg, #efeee8 0%, #e9e8e1 100%);
+  border-top: 1px solid var(--color-line);
+}
