@@ -148,7 +148,7 @@ def run_groundability(
     for t in req.must_answer:
         ev = index.search(f"{t.topic} {t.description}", k)
         evidence[t.id] = ev
-        shown = "\n".join(f"  [{e.chunk_id}] {' '.join(e.snippet.split())[:450]}" for e in ev) or "  (no passage matched)"
+        shown = "\n".join(f"  [{e.chunk_id}] {' '.join(e.snippet.split())[:1600]}" for e in ev) or "  (no passage matched)"
         blocks.append(f"TOPIC {t.id}: {t.topic} - {t.description}\n{shown}")
     sys_p, user_p = load_prompt("groundability", topics_with_evidence="\n\n".join(blocks))
     judged = {j.topic_id: j for j in llm.json(GroundabilityJudgements, sys_p, user_p, role="groundability").topics}

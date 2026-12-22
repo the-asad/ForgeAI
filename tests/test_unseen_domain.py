@@ -70,3 +70,19 @@ def test_final_agent_reloads_from_disk(run_dir):
     agent, base = load_agent(run_dir / "final_agent.json")
     resp = AgentRuntime(agent, base, FakeLLM(s, brief_driven_responder)).ask("What are the grading weights?")
     assert resp.contract_valid
+
+
+def test_groundability_sees_whole_passages(tmp_path):
+    """Regression: evidence was cut to 450 chars, hiding facts late in a passage (topic wrongly 'unsupported')."""
+    prompts = []
+
+    def spy(role, system, user):
+        if role == "groundability":
+            prompts.append(user)
+        return brief_driven_responder(role, system, user)
+
+    s = load_settings(env_path=None)
+    run_factory(FIX / "brief.md", FIX / "docs", mode="unattended", llm=FakeLLM(s, spy), settings=s, runs_dir=tmp_path, run_name="n")
+    late = prompts[0].split("TOPIC T2:")[1].split("TOPIC T3:")[0]
+    assert "late submission penalties" in late
+    assert "lose 10 percent of the available marks" in late
